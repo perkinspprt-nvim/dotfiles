@@ -1,0 +1,10729 @@
+clear
+code
+ls
+clear
+cd code/venv
+ls
+ls bro code
+ls "bro code"
+bat 'bro 07.py'
+cd 'bro code'
+bat 'bro 07.py'
+clear
+nice
+vim POOP.py
+cla
+clear
+cd
+nvim 
+clear
+ls
+clear
+tmux rename-window "main-term"
+clear
+neofetch
+clear
+hash
+yapp
+clear
+ls
+clear
+ls
+neofetch
+clear
+ncie
+neofetch
+htop
+btop
+clear
+sls
+clear
+ranger
+clear
+nvim
+clear
+ls
+clear
+ls
+clear
+cls
+colorls
+clear
+ssh --help
+ssh 0h
+ssh -h
+clear
+ls
+clear
+emacs
+clear
+helix
+cargo install helix
+brew install helix
+helix
+hx
+clear
+ls
+clear
+ls 
+clear
+neofetc
+neofetch 
+ls
+clear
+nvim .config/alacritty/alacritty.yml
+celar
+clear
+brew install wezterm
+brew reinstall wezterm
+clear
+cd ~/Documents/wallpapers
+git clone https://github.com/tokyo-night/wallpapers
+ls
+git clone https://github.com/tokyo-night/wallpapers
+git clone https://github.com/linuxdotexe/nordic-wallpapers
+git clone https://github.com/linuxdotexe/nordic-wallpapers
+git clone https://github.com/linuxdotexe/nordic-wallpapers
+git clone https://github.com/linuxdotexe/nordic-wallpapers
+git clone https://github.com/linuxdotexe/nordic-wallpapers
+git clone https://github.com/linuxdotexe/nordic-wallpapers/tree/master/wallpapers
+git clone https://github.com/linuxdotexe/nordic-wallpapers
+git clone https://github.com/linuxdotexe/nordic-wallpapers
+clear
+cd
+nvim ~/.config/alacritty/alacritty.yml
+clear
+clearx
+clear
+clear
+bash
+clear
+ls
+clea
+clea
+clea
+clear
+zsh
+clear
+nvim
+clear
+vim
+neofetc
+neofetch
+ls
+clear
+nvim
+ls
+clear
+ncie
+ ...
+clear
+ls
+clear
+pwd
+nie
+ripgrep
+ls
+pg
+rg
+ls
+clear
+ zsh 
+exa
+clear
+exa -l
+exa -a
+exa nice 
+clear
+nvim 
+clear
+cd .config/starship/
+nvim
+clear
+cd
+ls
+clear
+ls
+clear
+cd .config/starship/
+nvim
+zsh
+nvim
+clear
+ls
+clar
+clear
+nice
+zsh
+clear
+doom sync
+lang cc
+q
+clear
+ls
+doom doctor
+doom sync
+cd ~/Documents/org/
+git clone https://github.com/doomemacs/doomemacs
+touch DT_doomguide.org
+ls
+doom doctor
+doom help
+ls
+cls
+bat DT_doomguide.org
+bat DT_doomguide.org
+bat ~/Documets/Joseph-OB/Homepage.md
+\:cd ..
+cd ..
+ls
+cd Joseph-OB
+ls
+bat Homepage.md
+clear
+ls
+cleat
+clear
+neofethc
+neofeht
+neofehtch
+neofetc'neofethc\
+neo\
+qqq\
+'
+clear
+neofetch
+clear
+ls
+cd
+ls
+clear
+exA
+EXA
+exa
+exa -al
+exa -h
+exa --help
+exa -alU
+exa -alugit
+exa -alu --git
+bat exa -alu
+bat exa
+man exa
+exa -L
+exa -L repos
+exa -G
+exa K
+exa -i
+exa -r
+exa -s
+exa -m
+exa l
+exa .
+clear
+nvim
+zsh
+ls
+cd
+ls
+clear
+export STARSHIP_CONFIG=~/example/non/default/path/starship.toml\
+
+nvim zsh
+clear
+zsh
+clear
+nice
+clear
+neofetch
+brew install tizonia
+clear
+nvim .config/nvim
+nvim
+clear
+nvim
+vim ~/.config/nvim/lua/core/
+nvim
+nvim
+nvim
+nvim
+\:nvim
+\:nvim
+\:nvim
+nvim
+clear
+brew install pywall
+brew install piewall
+brew install piwall
+clear
+pywall
+clear
+brew install pywal
+pip3 install pywal
+pywal
+pip3 install --user pywal\
+\
+# Add local 'pip' to PATH:\
+# (In your .bashrc, .zshrc etc)\
+export PATH="${PATH}:${HOME}/.local/bin/"
+pip3 install --user pywal\
+export PATH="${PATH}:${HOME}/.local/bin/"
+pywal
+clear
+brew install tldr
+tldr ffmpeg
+tldr youtube-dl
+brew install spotify-dl
+brew install spotifyd
+spotifyd
+tldr spotifyd
+tldr curl 
+spotify-dl https://open.spotify.com/playlist/2FuYtRxaOikSsfNZ05Nj3c
+spotifyd https://open.spotify.com/playlist/2FuYtRxaOikSsfNZ05Nj3c
+brew uninstall spotifyd
+pip3 install spotify_dl
+spotify-dl
+spotify_dl
+spotify_dl pip3 install spotify_dl
+spotify_dl https://open.spotify.com/playlist/2FuYtRxaOikSsfNZ05Nj3c
+spotify_dl -h
+spotify_dl -l https://open.spotify.com/playlist/2FuYtRxaOikSsfNZ05Nj3c -o ~/mymedia
+clear
+clar
+clear
+zplug install git
+...
+zplud update
+clear
+nvim
+nvim
+cd
+cd code
+ls
+cd Od
+cd Odinproject
+clear
+nvim 
+cd ~/repos/odin-recipes
+nvim
+nvim
+clear
+zsh
+zsh
+clear
+cleat
+clear
+zsh
+neofetch
+s 
+ls
+nice
+nice ls
+nice zsh
+zsh
+clear
+ncie
+cd
+ls
+clear
+zsh
+clear
+ls
+clear
+zsh
+clear
+emacs
+clear
+ls
+clear
+emacs
+emacs
+clear
+brew install ranger
+clear
+ls
+clear
+hash
+clear
+p10k
+brew install starship
+starship
+ranger
+ranger -a
+ranger -h
+ranger -l
+ranger .config
+ls
+clear
+nvim .config/zsh/
+mkdir -p ~/.config && touch ~/.config/starship.toml\
+
+ranger .config
+zsh
+ls
+clear
+zsh
+ls
+zsh
+clear
+ls
+cd 
+cls
+cd ~/repos
+ls
+cd Odin-sidework
+ls
+clear
+cls
+cls
+brew doctor
+q
+clear
+cd
+clear
+clear
+la
+clear
+nice
+clear
+neofetch
+z
+z
+fz
+fzf
+clear
+cargo help
+starship
+starship -h
+starship --help
+ls
+clear
+zsh
+ls
+cd
+vlra
+vim .config/starship/starship.toml
+clear
+ls
+clear
+nice
+clear
+neofetch
+clea
+clear
+zsh
+ncie 
+nice 
+ls
+clear
+zsh
+clear
+ls
+clear
+ls
+clear
+p
+pd
+ll
+ls
+lc
+er
+e
+ls
+ cla
+clear
+cd
+ls
+clear
+ls
+man go
+clear
+clear
+neofetch
+syncthing
+clear
+neeofetch
+neofetch
+clear
+nvim ~/.config/alacritty/alacritty.yml
+clear
+ls
+clear
+neofetch
+clear
+nice 
+clear
+neofetch
+clear
+brew install orion 
+clear
+htop
+clear
+btop
+clear
+ls
+ol
+kk
+k
+h
+z
+ff
+hh
+uu
+oo
+yi
+yo
+ls'\
+tyc\
+\
+\
+'
+clear 
+neo
+ld
+ssh
+ssh Joseph's-iphone-12\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+Ã§\
+\
+
+clear ssh help
+wiki-tui 
+ls
+q
+clear
+cd ~/repos/odin-recipes/
+ls
+clear
+nice
+clear
+clear
+ls
+celar
+clear
+ls
+clear
+neofetch
+bat 
+clear
+nice
+clear
+ls
+clear
+this is code
+clear
+clrar
+clear
+ls
+clear
+neofetch
+q
+clear
+ls
+clear
+neofetch
+clear
+ ncie 
+clear
+ls
+clear
+cd ../css-exercises
+ls
+clear
+brew install gcc
+brew install neovim
+lsclear
+clear
+lvim
+clear
+git add .
+git status
+'git commit -m "Finished 01-css-methods ^difficulty : easy^"'
+git commit -m "Finished 01-css-methods ^difficulty: easy^"
+git status
+clear
+git add .
+git status
+git commit -m "Finished 02-class-id-selectors. ^Difficulty : easy^"
+git status
+clear
+clear
+nice
+clear
+ok
+this is where I code 
+clear
+zsh
+zsh
+clear
+ls
+clear
+cd repos
+ls
+clear
+cd
+ls
+python stop
+python3 stop
+w
+clar
+clear
+nice
+clear
+neofetch
+clear
+zsh
+c;ear
+clear
+nice
+clear
+nvim
+nvim 
+clear
+nvim
+nvim
+nvim
+clear
+nvim
+clear
+\:cd ..
+cd ..
+git clone https://github.com/perkinspprt-nvim/css-exercises
+\:cd css-exercises
+cd css-exercises
+ls
+clear
+ls
+clear
+exa
+nvim 
+clear
+ncie 
+ q:q
+\:q
+clear
+wiki-tui
+clear
+ls -l 
+ls 0al
+ls -al
+ls -al
+exa -al
+hashcat
+ls
+rm -rf jbr_err_pid15471.log
+rm -rf java_error_in_pycharm_15471.log
+cat hello_world
+lqcqqq:Q
+clear
+ls
+ls
+clear
+ls
+cd Public
+ls
+clear
+cd Drop Boc
+clear
+neofetch
+btop
+cd
+brew install helix
+helix
+hx
+clear
+man fzf
+fzf -m index/html
+fzf -m
+fzf -i
+brew install nethack
+nethack
+nethack
+clear
+nethack
+nethack
+nethack
+clear
+nethack
+nethack
+nethack
+nethack
+nethack
+clear
+nvim .config/zsh/.zshrc
+clear
+nvim .config/zsh/.zshrc
+zsh
+clear
+tmux
+ls
+clear
+ls
+clear
+tmux ls
+tmux a 
+clear
+tmux a
+tmux a
+tmux a
+tmux a
+cd
+ls
+clear
+s
+clear
+me-vim
+me
+mevim
+clear
+cd ~/.config/me-vim/
+ls
+cd init.lua
+bigls
+nvim init.lua
+cd ..
+nvim zsh/.zshrc
+clear
+nvim zsh/.zshrc
+clear
+tmux a
+ls
+clear
+cd
+clear
+cd "Documents/pdf books/"
+ls
+nvim
+ls
+clear
+lsd
+clear
+ls
+clear
+lsd
+clear
+lsd -a
+q
+clea
+clear
+bat
+cd Documents/Joseph-OB
+git push
+clear
+tmux rename-window "code-editor"
+clear
+ls
+clear
+nvim
+clear
+nvim
+clear
+cd
+nvim
+cear
+clear
+brew install obsidian
+brew update obsidian
+brew upgrade obsidian
+defaults write com.apple.Dock autohide-delay -float 4 && killall Dock
+defaults delete com.apple.Dock autohide-delay
+defaults delete com.apple.Dock autohide-delay && killall Dock\
+
+defaults delete com.apple.Dock autohide-delay && killall Dock\
+
+defaults write com.apple.Dock autohide-delay -float 4
+defaults delete com.apple.Dock autohide-delay && killall Dock\
+
+killall Dock\
+
+defaults write com.apple.Dock autohide-delay -float 3.5 && killall Dock
+defaults write com.apple.Dock autohide-delay -float 2 && killall Dock\
+
+defaults delete com.apple.Dock autohide-delay && killall Dock\
+
+defaults write com.apple.Dock autohide-delay -float 2 && killall Dock\
+
+clear
+User\
+3 \pi + \frac {3 \pi} {2}\
+\
+\
+ChatGPT\
+Sure, let's break it down step by step.\
+\
+3\
+Ï€\
++\
+3\
+Ï€\
+2\
+3Ï€+ \
+2\
+3Ï€\
+â€ƒ«	\
+ :\
+\
+3\
+Ï€\
+3Ï€ - This is three times the mathematical constant pi (Ï€).\
+3\
+Ï€\
+2\
+2\
+3Ï€\
+â€ƒ«	\
+  - This is three halves (or 1.5 times) of pi.\
+Now, let's add them:\
+\
+3\
+Ï€\
++\
+3\
+Ï€\
+2\
+=\
+6\
+Ï€\
+2\
++\
+3\
+Ï€\
+2\
+3Ï€+ \
+2\
+3Ï€\
+â€ƒ«	\
+ = \
+2\
+6Ï€\
+â€ƒ«	\
+ + \
+2\
+3Ï€\
+â€ƒ«	\
+ .\
+\
+Combine the numerators:\
+\
+=\
+9\
+Ï€\
+2\
+= \
+2\
+9Ï€\
+â€ƒ«	\
+ .\
+\
+So, \
+3\
+Ï€\
++\
+3\
+Ï€\
+2\
+=\
+9\
+Ï€\
+2\
+3Ï€+ \
+2\
+3Ï€\
+â€ƒ«	\
+ = \
+2\
+9Ï€\
+â€ƒ«	\
+ .\
+\
+\
+\
+User\
+oohhh, I had to change the denominator so that they matched and I could easily add them. \
+\
+whatfont do you use chat ?\
+\
+\
+ChatGPT\
+That's a great observation! Adjusting the denominators to match makes it easier to add or subtract fractions.\
+\
+Regarding your question about the font, as a text-based AI, I don't have a specific font. The appearance of the text depends on the platform or application you're using to interact with me. It's determined by the styling choices made by the developers of that particular interface. If you have any specific preferences or concerns about the text appearance, you might want to check the settings of the platform you're using.\
+\
+\
+\
+User\
+well I am using your web app at chat.openai.com\
+\
+\
+ChatGPT\
+Got it! If you're using the web app at chat.openai.com, the appearance of the text is likely determined by the default styles of the web page or any custom styles applied by the developers of the OpenAI platform. You may not have direct control over the font used in this case. If you have specific preferences or encounter any issues related to the text appearance, you might want to check if there are any settings or options within the web app that allow you to customize the display. If not, it's likely determined by the default styling of the application.\
+\
+\
+\
+User\
+hey, this is what i saw under font familt when I pressed F12. hope that isnt illegal \
+\
+font-family: SÃ¶hne,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif,Helvetica Neue,Arial,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;\
+\
+\
+ChatGPT\
+No worries! What you're seeing is the list of font families in the CSS (Cascading Style Sheets) of the web app. It specifies a hierarchy of font preferences. If the first font ("SÃ¶hne") is not available, it falls back to the next one, and so on.\
+\
+In simpler terms, the web app tries to use "SÃ¶hne" as the preferred font, but if that's not accessible, it will use one of the others in the list. This helps ensure that the text is displayed in a readable manner even if the preferred font is not available on a user's device.\
+\
+It's not illegal to view or share this information; it's part of the transparency in web development. If you have any more questions or if there's anything else you'd like to know, feel free to ask!\
+\
+\
+\
+User\
+describe the Sohne font to me\
+\
+\
+ChatGPT\
+"SÃ¶hne" is a typeface or font that is often associated with a modern and clean design. While I don't have the ability to display fonts visually, I can describe common characteristics that are often associated with "SÃ¶hne":\
+\
+Modern Aesthetics: "SÃ¶hne" typically has a modern and contemporary appearance. It may have clean lines and a sleek design, making it suitable for various applications.\
+Sans-serif: It's likely a sans-serif font, meaning it doesn't have the small lines at the end of characters, which are called serifs. Sans-serif fonts are often chosen for their clean and straightforward look.\
+Versatility: Fonts like "SÃ¶hne" are often designed to be versatile, suitable for a range of uses from print to digital media.\
+Legibility: The font is designed to be easily readable, both in print and on screens, contributing to a pleasant reading experience.\
+Remember, the actual visual experience of a font can vary, and it's often best appreciated by seeing it in use. If you're interested in using or learning more about "SÃ¶hne," you might find additional details on the website of the font's creator or distributor.\
+\
+\
+\
+User\
+which common fonts are really similar to it\
+\
+\
+ChatGPT\
+"SÃ¶hne" belongs to a category of modern sans-serif fonts. While it has its unique characteristics, there are some other common fonts that share a similar modern and clean design. Here are a few fonts that you might find to be in the same style:\
+\
+Helvetica: A classic and widely used sans-serif font known for its neutrality and clarity.\
+Arial: Another popular sans-serif font often used in digital and print media. It's similar to Helvetica.\
+Roboto: Designed for better readability on screens, Roboto is the default font on many Android devices.\
+Segoe UI: Commonly used in Microsoft products, it has a clean and modern appearance.\
+Lato: A sans-serif font with a modern feel, Lato is known for its versatility and readability.\
+Remember that while these fonts share some characteristics with "SÃ¶hne," each font has its own unique features. If you're specifically looking for a similar font, you might want to explore fonts like "Proxima Nova," "Aktiv Grotesk," or other modern sans-serif typefaces that have a clean and contemporary look.\
+\
+\
+\
+User\
+hey chat, I want to hide this little bar it says homeage -vault - Obsidian v 1.5.3 above obsidian and even the 3 colours buttons for window management \
+\
+\
+ChatGPT\
+It sounds like you want to hide the navigation bar and the window management buttons in the Obsidian app. While I can't interact with the Obsidian app directly, I can guide you on how you might achieve this based on common practices.\
+\
+Navigation Bar:\
+Check if Obsidian has a settings menu or options panel. Look for a "View" or "Appearance" section.\
+There may be an option to hide or customize the navigation bar or title bar.\
+Window Management Buttons:\
+Obsidian may offer options to customize the window or toolbar. Check for settings related to the toolbar or window layout.\
+Some applications provide the ability to hide or customize these buttons in their settings.\
+Custom CSS:\
+Obsidian might support custom CSS. If so, you can add custom styles to hide specific elements.\
+Open the Obsidian settings and check for a section related to themes or custom CSS.\
+If you find a custom CSS option, you can add styles to hide the elements you mentioned. For example:\
+css\
+Copy code\
+/* Hide navigation bar */\
+.nav-container {\
+    display: none;\
+}\
+\
+/* Hide window management buttons */\
+.workspace-leaf.is-resizing::before {\
+    display: none;\
+}\
+Please note that the exact method can vary based on Obsidian versions and updates, and modifying CSS requires a basic understanding of the language. Always check Obsidian's official documentation or community forums for the most accurate and up-to-date information on customization options.\
+\
+\
+\
+User\
+WHat is a really good interface font.\
+\
+\
+ChatGPT\
+Choosing a good interface font depends on the specific design goals and the overall aesthetic you're aiming for. Here are a few popular and widely regarded interface fonts, each with its own characteristics:\
+\
+Roboto: Developed by Google, Roboto is a versatile and modern sans-serif font. It's designed to be readable on both screens and in print.\
+Helvetica / Arial: These classic fonts are widely used and known for their simplicity and readability. Helvetica is often preferred in design circles, while Arial is a common default on many systems.\
+Segoe UI: This Microsoft font is used in various Windows applications. It has a clean and modern appearance, making it suitable for interfaces.\
+Lato: Lato is a sans-serif font that is both elegant and readable. It has become popular for web interfaces and app design.\
+Montserrat: This font has gained popularity for its clean and modern look. It's often used in headings and for a contemporary feel.\
+Open Sans: Another versatile sans-serif font, Open Sans is known for its legibility. It works well in a variety of interface designs.\
+Remember to consider factors like readability, the overall design theme, and the platform or device where the font will be used. Additionally, some fonts may have licensing considerations, so be sure to check the terms if you're using them in a commercial project.\
+\
+\
+\
+User\
+more common default ones\
+\
+\
+ChatGPT\
+Certainly! In addition to the ones mentioned earlier, here are some more common default interface fonts that you might encounter:\
+\
+Tahoma: A sans-serif font that is often used in Microsoft products. It's known for its clarity and legibility.\
+Verdana: Another Microsoft font, Verdana is designed for easy reading on screens, especially at smaller sizes.\
+Sans-serif (Generic): Depending on the platform or website, the generic sans-serif font may be used. This is a default fallback when a specific font is not available.\
+Helvetica Neue: An updated version of the classic Helvetica, Helvetica Neue is commonly used in Apple products.\
+Calibri: The default font in Microsoft Office applications like Word and PowerPoint. It's a modern sans-serif font.\
+Arial Narrow: A more condensed version of Arial, suitable for situations where space is limited.\
+These fonts are often chosen for their legibility, neutrality, and wide availability across different systems. Keep in mind that the default fonts can vary based on the operating system and applications you're using.\
+\
+\
+\
+User\
+more\
+\
+\
+ChatGPT\
+Certainly! Here are a few more common default interface fonts:\
+\
+Georgia: A serif font that is often used in web design and offers a more traditional and formal feel.\
+Times New Roman: A classic serif font widely used in print and digital documents. It has a traditional and formal appearance.\
+Courier New: A monospaced font, meaning each character takes up the same amount of horizontal space. Often used for code and plain text.\
+Palatino Linotype: A serif font with a distinctive and elegant appearance, commonly used for both print and digital design.\
+Arial Black: A bold version of Arial, suitable for headings and emphasis.\
+Candara: A sans-serif font designed for clear readability on screens, often used in Microsoft products.\
+Remember that font preferences can vary based on personal taste and the context of your design. It's always a good idea to consider the overall theme and purpose of your interface when choosing a font.\
+\
+\
+\
+User\
+hw oto remove the bookmark icon in the bottom right of obsidian\
+\
+\
+ChatGPT\
+To remove the bookmark icon in the bottom right of Obsidian, you may need to modify the CSS (Cascading Style Sheets) in the application. Here are general steps you can follow:\
+\
+Open Obsidian Settings:\
+Launch Obsidian and click on the gear icon at the bottom left to open the Settings.\
+Access Appearance Settings:\
+In the Settings menu, look for an "Appearance" or "Theme" section.\
+Enable Custom CSS:\
+Check if Obsidian allows you to add custom CSS. This is often found in the Appearance or Theme settings. Look for an option like "Custom CSS" or "Style Settings."\
+Add Custom CSS to Hide Bookmark Icon:\
+If custom CSS is supported, you can add the following code to hide the bookmark icon:\
+css\
+Copy code\
+/* Hide bookmark icon */\
+.ribbon-container {\
+    display: none !important;\
+}\
+This CSS code targets the class associated with the bookmark icon container and sets its display property to none, effectively hiding it.\
+Save Changes:\
+After adding the custom CSS, make sure to save your changes if there's a "Save" or "Apply" button.\
+Please note that modifying CSS requires a basic understanding of the language, and the availability of custom CSS features may depend on your Obsidian version. Always check the Obsidian documentation or community forums for the most accurate and up-to-date information on customization options.\
+\
+\
+\
+User\
+help. I wanted to delay my dock opening but now it is gone. \
+here is the command I used. \
+\
+defaults write com.apple.Dock autohide-delay -float 4 && killall Dock\
+\
+\
+ChatGPT\
+It looks like the command you used is intended to delay the auto-hide feature of the dock on a macOS system. However, the delay you set to 4 seconds might have caused the dock to disappear immediately after the command was executed.\
+\
+Here's how you can fix it:\
+\
+Revert to Default Delay:\
+To revert to the default delay, you can run the following command in the Terminal:\
+bash\
+Copy code\
+defaults delete com.apple.Dock autohide-delay && killall Dock
+z
+ChatGPT\
+It looks like the command you used is intended to delay the auto-hide feature of the dock on a macOS system. However, the delay you set to 4 seconds might have caused the dock to disappear immediately after the command was executed.\
+\
+Here's how you can fix it:\
+\
+Revert to Default Delay:\
+To revert to the default delay, you can run the following command in the Terminal:\
+bash\
+Copy code\
+defaults delete com.apple.Dock autohide-delay && killall Dock\
+\
+
+clear
+defaults delete com.apple.Dock autohide-delay && killall Dock\
+
+defaults write com.apple.Dock autohide-delay -float 1.2 && killall Dock
+clear
+lsd
+clear
+nvim .config/zsh/.zshrc
+c;ear
+clear
+zsh
+tmux
+tmux attach
+tmux at
+tmux
+nvim 
+nvim 
+clear
+\:
+clear
+\:q
+ls
+clear
+tmux at
+tmux rename-window "secondary&"
+tmux rename-window "nvim"
+ls
+clear
+nvim
+nvim
+clear
+ls
+clear
+lsd
+lsd
+clear
+lsd
+clear
+ls
+clea
+clear
+cd .config/nvim
+ls
+clear
+nvim
+clear
+nviim
+nvim
+clear
+nvim
+clea
+clear
+nvim
+nvim
+clear
+nvim
+clear
+nvim
+clear
+ls
+nvim
+clear
+nvim
+clear
+nvim
+nvim
+clear
+nvim
+clear
+nvim
+clear
+nvim
+clear
+nvim
+nvim
+clear
+ls
+clear
+nvim
+nvim
+clear
+ls
+git status
+git push
+ls
+clear
+nvim
+clear
+nvim
+nvim
+clear
+nvim
+ls
+clear
+clear
+cd
+cd code
+ls
+clear
+ls
+cd venv
+ls
+mkdir python_rev
+cd python_rev
+ls
+clear
+touch classes_prac.py
+ls
+nvim
+clear
+nvim
+nvim
+nvim
+clear
+nvim
+tmux rename-window "secondary&"
+clear
+ls
+clear
+lsd
+clear
+gitui
+cd .config/nvim
+gitui
+ckear
+clear
+ls
+clear
+cd
+ls
+clear
+ls
+neofetch
+lsd
+clear
+brew
+~-lsd
+cleae
+cl
+clear
+lsd
+cd code
+lsd
+jav
+cd Javascriopt
+ lsd
+nvim
+clear
+lsd
+lsd
+clear
+cd
+lsd
+cls
+clear
+lsd
+clear
+ls
+clear
+cd code/venv/py_rev
+ls
+cd code/venv
+ls
+cd python_rev
+ls
+clear
+zsh
+ls
+clear
+this 
+cler
+clear
+brew uninstall --cask alfred
+ls
+clear
+noefetch
+neofetch
+ls
+clear
+lsd
+clear
+cd Documents
+ls
+cd Joseph-OB
+ls
+ls -a
+cd .obsidian
+ls
+nvim
+clear
+s
+ls
+clear
+cd themes
+ls
+nvim
+lvim
+clear
+brop
+btop
+lol
+lolcat
+brew install lolcat
+lolcat
+clear
+cd
+ls
+clear
+cd .config
+ls
+cd nvim
+ls
+clear
+nvim
+clear
+ls
+clear
+nice
+c;ear
+cear
+;
+clear
+;
+clear
+node --h
+node -h
+man node
+clear
+cd 
+cd repos
+ls
+git clone git@github.com:perkinspprt-nvim/Joseph-OB.git
+ls
+cd Joseph-OB
+ls -a
+ls
+ls
+cd ~/Documents/Joseph-OB/
+ls
+git commit -m "first commit."
+git@github.com:perkinspprt-nvim/Jos
+git branch --unset-upstream
+git commit -m "first commit"
+git push
+git push --set-upstream origin main
+git push
+nvim
+cd .git
+ls
+cd
+cd Documents/Joseph-OB/.git
+ls
+nvim
+nvim
+ls
+nvim config
+nvim config
+clear
+git config --global core.autocrlf input\
+
+ls
+clear
+ls
+clear
+ls
+cd ..
+ls
+git status
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+lvim
+nvim
+tmux rename-window "origin"
+ls
+clear
+ls
+git status
+clear
+ls
+clear
+ls
+clear
+gitui
+clear
+ls
+clear
+nvim
+nvim
+clear
+ls
+clear
+cd
+clear
+repos 
+clear
+cd repos
+ls
+rm -rf Joseph-OB
+ls
+clear
+git clone https://github.com/perkinspprt-nvim/Joseph-OB.git
+ls
+cd ~/Documents/Joseph-Ob
+ls
+l
+ls
+git status
+--unset-upstream
+git branch --unset-upstream
+ls
+clear
+git status
+ls
+clear
+l
+ls
+clear
+git commit -m "First manual commit."
+git add .
+git commit -m "first manual commit."
+ls
+git push 
+git push --set-upstream origin main
+clear
+git status
+git push origin main
+git push
+git --set-upstream origin main
+git push --set-upstream origin main
+clear
+git push origin main
+c
+clear
+git branch --set-upstream-to=main your_branch_name
+git branch --set-upstream-to=main main
+ls
+git branch --set-upstream
+ls
+git status
+git branch --set-upstream main
+git branch --set-upstream-to
+git branch --set-upstream-to main
+git branch --set-upstream-to up
+git fetch
+ls
+git status
+git add .
+git commit -m "First manual commit."
+git push
+git push origin main
+2
+lear
+git stop
+clear
+rm -rf .git
+ls
+clear
+this is sparta
+vlsr
+tvlear
+lear
+v;er
+v;esr
+clear
+la
+clear
+git status
+ls
+clear
+cd
+ls
+clear
+git status
+ls
+clear
+ls
+clear
+cls 
+clear
+lsd
+clear
+nvim
+clear
+ls
+clea
+clear
+lsd
+clear
+ls
+cd clear
+clear
+nvim .config/zsh/.zshrc 
+clear
+zsh
+lsd
+clear
+lsd
+cd beginner_days
+ls
+clear
+lsd
+cd ..
+;s
+lsd
+cd odin-recipes
+ls
+lsd
+nvim
+clear
+cd
+l
+clear
+lsd
+ls
+clear
+lsd
+clear
+clear
+cear
+clear
+wow
+clear
+shell
+bash start.sh
+clear
+zi
+ls
+git cd css-exercises
+cd css-exercises
+ls
+clear
+git status
+git restore foundations/06-cascade-fix/README.md
+ls
+clear
+git status
+ls
+clear
+nbvim
+nvim
+nvim
+clear
+nvim
+clear
+nvim
+clear
+nvim
+nvim
+nvm
+nvim
+clear
+code
+clear
+nvim
+nvim
+cd repos
+cd ..
+ls
+git status
+nvim
+;q
+clear
+nvim
+clear
+ls
+cd Odin-sidework
+nvim
+clear
+gitui
+clear
+cd .. ..
+cd ..
+git clone https://github.com/Koubae/Programming-CookBook.git
+ls
+cd Programming-CookBook
+nvim
+clear
+git status
+git push
+clear
+git help
+clear
+lvim
+clear
+help
+nvim
+clea
+clear
+cd repos
+cd ..
+lsd
+ls
+lsd
+lsd Odin-sidework
+zsh
+clear
+mvim
+mevim
+nvim
+git clone https://github.com/cpow/neovim-for-newbs.git
+mevim
+git clone --branch ep-3-lsps https://github.com/cpow/neovim-for-newbs.git
+mevim
+ls /lua/
+ls lua/
+nvim
+clear
+mevim
+zsh
+clear
+cd
+clear
+ovim
+clear
+zsh
+clear
+ovim
+clear
+ovim
+clear
+;
+ovim
+nvim ~/.config/omarvim/
+ovim
+;q
+clear
+ls
+clear
+noice
+c;ear
+mvim
+clear
+ls
+clear
+mkdir -p ~/.config\
+git clone git@github.com:rafi/vim-config.git ~/.config/nvim\
+cd ~/.config/nvim
+nvim
+clear
+nvim
+clear
+mkdir -p ~/.config\
+git clone git@github.com:rafi/vim-config.git ~/.config/nvim\
+cd ~/.config/nvim
+cd
+ls
+mkdir -p ~/.config\
+git clone git@github.com:rafi/vim-config.git ~/.config/nvim\
+cd ~/.config/nvim
+nvim
+clear
+nvim
+brew install gcc-11
+brew install gcc@11
+nvim
+clear
+nvim
+cd
+nvim
+clear
+ls
+clear
+gitui
+clear
+ls
+clear
+spotify-tui
+spt
+brew install spotify-tui
+spotify-tui
+spt
+clear
+ls
+clear
+bigls
+bigls -a
+cd .config
+bigls
+cd
+ls
+clear
+clear
+cd ~/.config
+ls
+git clone https://github.com/joshmedeski/dotfiles/tree/main/.config/wezterm
+git clone https://github.com/joshmedeski/dotfiles.git
+git clone https://github.com/joshmedeski/dotfiles.git
+clear
+nvim
+clear
+spotify-tui
+spt
+clear
+spotifyd
+brew install spotifyd
+spotifyd
+spotifyd
+brew services start spotifyd
+spotifyd
+clear
+cd
+spt
+clear
+spotifyd
+cargo install spotifyd
+brew install spotifyd
+clear
+nvim .config/alacritty/alacritty.yml
+clear
+nvim
+clear
+nvim
+cd .config
+ls
+clea
+clear
+git clone https://github.com/joshmedeski/dotfiles.git
+git clone https://github.com/joshmedeski/dotfiles.git
+clclear
+clear
+git clone https://github.com/joshmedeski/dotfiles.git
+git clone --depth 1 .config https://github.com/joshmedeski/dotfiles.git
+git clone --depth 1 https://github.com/joshmedeski/dotfiles.git .config
+git clone --depth 1 https://github.com/joshmedeski/dotfiles.git .config
+[200~git clone --depth 1 https://github.com/joshmedeski/dotfiles.git .config~
+ clear
+git clone --depth 1 https://github.com/joshmedeski/dotfiles.git .config
+nvim /Users/joseph/.config/wezterm/utils/helpers.lua
+clear
+neofetch
+clear
+this
+clear
+wow
+nvim alacritty/alacritty.yml
+clear
+ls
+clear
+clear
+cd
+clear
+neofetch
+ls
+celar
+bigls
+clear
+ssh joseph's-iphone-12
+clear
+openssh
+clear
+zoxide
+clear
+nvim .config/zsh/.zshrc
+clear
+z
+zoxide
+zo 
+zo
+zoz
+zox
+zpx
+ZO
+clear
+zsh
+clear
+lsd
+clea
+clear
+lsd -a
+clear
+vim
+clear
+vi
+c;ear
+clear
+nice
+clear
+neofetc
+neofetch
+lsd
+clear
+lsd repos
+lsd code
+lsd code/c
+lsd
+lsd engDictionarylarge.txt
+zi
+z add zsh
+zi add zsh
+ls
+zoxide add zsh
+zi
+nvim
+ls
+ls
+ls -a
+nvim
+clear
+ls
+nvim
+clear
+zsh
+tmux rename-window "text-editor"
+nvim
+clear
+nvim ~/.ssh
+clear
+git
+clear
+nvim ~/.ssh/config
+cd ~/repos/css-exercises/
+ls
+nvim
+clear
+ls
+clear
+exa
+exa -al
+clear
+neofetch
+clear
+nvim
+;clear
+nvim
+clear
+zoxide
+brew install zoxide
+zoxide
+zd repos
+zoxide repos
+zoxide --help
+zoxide add ~
+zoxide query
+zoxide init
+zoxide edit
+clear
+nvim
+clear
+lvim
+lvim
+lvim
+lvim
+lvim
+lvim
+lvim
+clear
+lvim
+lvim
+lvim
+clear
+nvim
+clear
+git status
+git help
+clear
+git rm 06-cascade-fix/README.md
+git status
+git rm foundations/06-cascade-fix/README.md
+clear
+ls
+clear
+nice neofetch
+clear
+brew list
+zi
+clear
+zsh
+clear
+nvim
+clear
+nvim
+nvim .config
+clear
+ls
+clar
+clear
+brew install qutebrowser
+ls
+brew install qutebrowser
+clear
+nvim .config
+nvim
+nvim
+\:
+nvim
+nvim
+nvim
+nvim
+nvim
+clear
+nvim
+nvim
+nvim
+nvim
+nvim
+clear
+nvim
+nvim .config/nvim
+git add .config/nvim
+cd .config/nvim
+git add .
+git commit -m "live-server & autocommands fix."
+git push origin main
+clear
+\:q
+clear
+cd
+clear
+ls
+bigla
+bigla
+bigla
+bigls
+bigls -a
+start.sh
+nvim start.sh
+clear
+bigls
+clear
+clear
+nvim .config
+clear
+starship
+node
+clear
+neofetch
+clear
+clear
+ls
+clear
+ls
+ls -a
+lsd
+clear
+nvim .zshrc
+nvim .config/zsh/.zshrc
+lsd
+clear
+zsh
+clear
+mevim
+clear
+git clone https://github.com/cpow/neovim-for-newbs/tree/ep-4-linters-formatters-and-autocomplete-oh-my
+git clone --branch ep-3-lsps https://github.com/cpow/neovim-for-newbs.git
+ls
+clear
+mevim
+mevim 
+clear
+git clone vim.cmd("set expandtab")\
+vim.cmd("set tabstop=2")\
+vim.cmd("set softtabstop=2")\
+vim.cmd("set shiftwidth=2")\
+vim.g.mapleader = " "\
+\
+local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"\
+if not vim.loop.fs_stat(lazypath) then\
+  vim.fn.system({\
+    "git",\
+    "clone",\
+    "--filter=blob:none",\
+    "https://github.com/folke/lazy.nvim.git",\
+    "--branch=stable", -- latest stable release\
+    lazypath,\
+  })\
+end\
+vim.opt.rtp:prepend(lazypath)\
+\
+local plugins = {\
+  {\
+    "catppuccin/nvim",\
+    lazy = false,\
+    name = "catppuccin",\
+    priority = 1000\
+  },\
+  {\
+    'nvim-telescope/telescope.nvim', tag = '0.1.5',\
+    dependencies = { 'nvim-lua/plenary.nvim' }\
+  },\
+  {"nvim-treesitter/nvim-treesitter", build = ":TSUpdate"}\
+}\
+local opts = {}\
+\
+require("lazy").setup(plugins, opts)\
+\
+local builtin = require("telescope.builtin")\
+vim.keymap.set('n', '<C-p>', builtin.find_files, {})\
+vim.keymap.set('n', '<leader>fg', builtin.live_grep, {})\
+\
+local config = require("nvim-treesitter.configs")\
+config.setup({\
+  ensure_installed = {"lua", "javascript"},\
+  highlight = { enable = true },\
+  indent = { enable = true },  \
+})\
+\
+require("catppuccin").setup()\
+vim.cmd.colorscheme "catppuccin"uu
+git clone https://github.com/cpow/neovim-for-newbs.git
+mevim
+mevim
+nvim
+cd ..
+nvim 
+clear
+mevim
+mevim
+mevim
+mevim
+mevim
+mevim
+mevim
+clear
+mevim
+mevim
+clear
+mevim
+ls
+clear
+mevim
+mevim
+clear
+mevim
+git clone https://github.com/omerxx/dotfiles/tree/master/nvim/lua.git
+git clone https://github.com/omerxx/dotfiles/tree/master/nvim/lua
+cd
+cd .config
+ls
+https://github.com/omerxx/dotfiles/tree/master/nvim/lua
+git clone 
+git clone https://github.com/omerxx/dotfiles/tree/master/nvim/lua
+git clone --path nvim/lua https://github.com/omerxx/dotfiles/
+clear
+git clone https://github.com/omerxx/dotfiles/tree/master/nvim
+mkdir omarvim
+cd omarvim
+https://github.com/omerxx/dotfiles/tree/master/nvim
+git clone https://github.com/omerxx/dotfiles/tree/master/nvim
+git clone https://github.com/omerxx/dotfiles.git\
+
+clear
+zsh
+clear
+ls
+py3 classes_prac.py
+python3 classes_prac.py
+py3 classes_prac.py
+python3 classes_prac.py
+clear
+ls
+clear
+py3 classes_prac.py
+ls
+clear
+py3 classes_prac.py
+ls
+py3 classes_prac.py
+lsd
+clear
+py3 classes_prac.py
+clear
+py3 classes_prac.py
+clear
+ncie
+clear
+cd
+ls
+clear
+py3 classes_prac.py
+cd code/venv/python_rev
+cd code/venv/python_rev
+py3 classes_prac.py
+clear
+ls
+clear
+py3 classes_prac.py
+ls
+clear
+ls 
+clear
+clear
+bigls
+cd .config 
+bigls
+cd nvim
+ls
+bigls
+clear
+nvim
+clear
+ls
+clear
+cd ..
+ls
+mkdir me-vim
+cd me-vim
+ls
+touch init.lua
+clear
+nvim
+git clone https://github.com/cpow/neovim-for-newbs/tree/ep-2-lsps-and-modularization
+git clone https://github.com/cpow/neovim-for-newbs/tree/ep-2-lsps-and-modularization
+git clone https://github.com/cpow/neovim-for-newbs.git
+ls
+nvim ~/.config/zsh/.zshrc
+clear
+mevim
+zsh
+tmux rename-window "git_secondary"
+ls
+cd repos/css-exercises/
+ls
+clear
+ls
+clear
+colorls
+exa
+clear
+ls
+clear
+git status 
+clear
+git push origin main 
+git push origin main
+git -l
+git -h 
+tldr git
+git man 
+man git
+clear
+git 
+git init
+ls
+git status
+clear
+git push origin Main
+d
+clear
+git push origin main
+git push
+clear
+git -h
+git init 
+git push
+clear
+openssh
+ssh
+clear
+git push ssh
+clear
+git push help
+git help push
+git push git@github.com:perkinspprt-nvim/css-exercises.git
+git push
+git push
+clear
+git push
+clear
+git status
+git log
+clear
+clea
+clear
+git log
+clear
+clear
+cd ..
+ls
+clear
+git clone git@github.com:perkinspprt-nvim/css-exercises.git
+rm -rf css-exercises
+ls
+clear
+git clone git@github.com:perkinspprt-nvim/css-exercises.git
+syncthing
+clear
+git clone git@github.com:perkinspprt-nvim/css-exercises.git
+git account
+git --help
+git init
+git help
+clear
+git login
+clear
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_rsa
+ssh-add ~/.ssh/id_rsa
+ls ~/.ssh/
+ssh-add ~/.ssh
+git clone https://github.com/perkinspprt-nvim/css-exercises
+clear
+git clone git@github.com:perkinspprt-nvim/css-exercises.git
+clear
+git pull git@github.com:perkinspprt-nvim/css-exercises.git
+git config --global user.name "perkinspprt-nvim"\
+git config --global user.email "perkinspprttrue@gmail.com"
+ls
+git clone git@github.com:perkinspprt-nvim/css-exercises.git
+git clone git@github.com:perkinspprt-nvim/css-exercises.git
+eval "$(ssh-agent -s)"
+ssh-add -l -E sha256
+ssh-keygen -t ed25519 -C "perkinspprttrue@gmail.com"
+ssh-keygen -t ed25519 -C "your_email@example.com"
+clear
+git clone git@github.com:perkinspprt-nvim/css-exercises.git
+ls
+cd css-exercises
+clear
+git status
+git add .
+git commit -m "Finished 01-css-methods"
+ls
+clear
+git add .
+git commit -m "finished 02-class-id-selectors" 
+git push origin main
+clear
+git status
+git add .
+git status 
+git commit -m "Finished -03-group-selectors. Avril helped me."
+git push origin main
+clear
+tmux pause-session
+tmux -hel[
+tmux -h
+tmux --h
+tmux close 
+\:q
+\:q
+clear
+ls
+clear
+neofetch
+tmux deattach
+tmux d
+tmuz detach
+tmux dettach
+tmux detach
+tmux 
+clear
+nice
+clear
+ls
+clear
+exa 
+clear
+ls
+clear
+ss H
+ssh 
+clear
+la
+z-plug
+ls
+clear
+starship
+starship config
+starship prompt
+starship toggle
+clear
+ls
+clear
+cd foundations
+ls
+cd 04-chaining selectors
+cd 04-chaining-selectors
+ls
+ls
+mv pexels-andrea-piacquadio-3777931.jpg ./images/
+mv pexels-katho-mutodo-8434791.jpg ./images/
+ls
+clear
+cd ../..
+ls
+ckear
+clear
+ls
+git add .
+l
+ld
+ls
+clls
+clear
+git status
+git status
+git commit -m "Finished 04-chaining-selectors."
+ls
+clear
+ls
+git status
+git tree
+git --h
+git --help
+tldr git
+git help clone
+git clear
+tldr ssh
+tldr exa
+exa --long --header --icons --git
+git --long --all
+exa --long --all
+nvim ~/.config/zsh/.zshrc
+clear
+ls
+git add .
+git status
+git commit -m "Finished 05-descendant-combinator"
+ls
+clear
+la
+ls
+ls foundations
+clear
+gitui
+clear
+git status
+ls
+clear
+ls
+clear
+ls
+cd ~/foundations
+cd foundations
+ls
+ls
+clear
+clear
+brew uninstall spotifyd
+git add .
+git sstatus
+git status
+git commit -m "Finished 06-cascade-fix"
+git push 
+git push origin main 
+clear
+ ls
+clear
+bigls
+bigls
+bls
+zsh
+tmux at
+tmux
+=ls
+clear4
+clear
+nice
+cear
+clea
+clear
+ls
+clear
+nvim
+tmux kill-pane
+clear
+tmu
+tmux
+ls
+clear
+nvim
+clear
+ls
+clear
+ls
+clear
+cd /Users/joseph/code/venv/python_rev/pyprac01.py
+cd code/venv/python_rev/pyprac01.py
+cd 
+cd code/venv/
+ls
+clear
+ls
+cd python_rev
+ls
+clear
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+clear
+ls
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+[A
+py3 pyprac01.py
+clear
+clear
+clear
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+clear
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+[A
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+ear
+clear
+tmux kill-pane
+source /Users/joseph/code/venv/venv/bin/activate
+/Users/joseph/code/venv/venv/bin/python /Users/joseph/code/venv/python_rev/matrixrand.py
+/opt/homebrew/bin/python3.12 /Users/joseph/repos/pythonrev/matrixrand.py
+ /usr/bin/env /opt/homebrew/bin/python3.12 /Users/joseph/.vscode-oss/extensions/ms-python.python-2023.22.1-universal/pythonFiles/lib/python/debugpy/adapter/../../debugpy/launcher 59671 -- /Users/joseph/repos/pythonlol/matplotlib01/mat01.py 
+git push
+clear
+git status
+cd pythonlol
+git push
+git add .
+ls
+git commit -m "commiting my file to repo first time."
+ls
+git push
+/opt/homebrew/bin/python3.12
+clear
+py3 mat01.py
+cd pythonlol
+ls
+cd matplotlib.py
+cd matplotlib01
+ls
+ls
+clear
+mat01.py
+clear
+py3 mat01.py
+clear
+/opt/homebrew/bin/python3.12 /Users/joseph/repos/pythonlol/matplotlib01/mat01.py
+ls
+clear
+tmux at
+tmux rename-window 'NeoVim'
+lsd
+clear
+nvim
+nvim
+clear
+nvim
+clear
+nvim
+c;ear
+clear
+nvim
+tmux split-window -h 30
+clear
+tmux split-window -v -p 30
+tmux split-window -h -p 30
+ls
+clear
+nvim
+clear
+nvim
+clear
+nvim
+clear
+nvim
+clear
+nvim
+clear
+neofetch
+clear
+nice
+clear
+/Users/joseph/Documents/pdf-books/AP-physics-1_workbook.pdf
+ls
+ckear
+clear
+ lsd
+lsd -a
+clear
+ls
+clear
+tmux rename-window "core"
+lear
+clear
+brew install zoom
+lsd
+clear
+zsh
+clear
+nvim .config/alacritty/alacritty.yml
+clear
+lsd
+clear
+nvim
+nvim .config/alacritty/alacritty.yml
+clear
+lsd
+clear
+nvim
+nvim .config/alacritty/alacritty.yml
+clear
+lsd
+clea
+clear
+nvim
+clear
+cd Documents/wallpapers
+ls
+clear
+git clone https://github.com/visika/solarized-wallpapers
+git clonr https://gitlab.com/GasparVardanyan/solarized/-/tree/master/wallpapers-solari
+git clone https://gitlab.com/GasparVardanyan/solarized/-/tree/master/wallpapers-solarized
+git clone https://gitlab.com/GasparVardanyan/solarized/-/tree/master/wallpapers-solarized
+clear
+nice
+clear
+ls
+clea
+clea
+clear
+this 
+clear
+cd
+clear
+nvim
+cd .config/nvim
+ls
+clear
+nvim
+clear
+nvim
+clear
+nvim
+nvim
+nvim
+clear
+nvim
+c;ear
+nvim ../alacritty/alacritty.yml
+ls
+clear
+cd
+curl -fsSL https://raw.githubusercontent.com/spicetify/spicetify-cli/master/install.sh | sh
+spicetify
+ls
+sp
+sice
+spice
+clear
+spicetify update
+lsd -a
+clear
+fzf
+ls 
+ls -a
+cd .spicetify
+ls
+spicetify
+spicetify restore\
+rm -rf ~/.spicetify\
+rm -rf ~/.config/spicetify
+clear
+cd
+brew install spicetify/homebrew-tap/spicetify-cli
+~/.config/spicetify/config-xpui.ini
+cd ~/.config/spicetify/config-xpui.ini
+cd ~/.config/spicetify/
+~/.config/.spiceify
+ls
+spiceify
+cd .spicefy
+cd spicetify
+cd .spicetify
+ls -
+ls -a
+spicetify restore\
+rm -rf ~/.spicetify\
+rm -rf ~/.config/spicetify
+clear
+xcurl -fsSL https://raw.githubusercontent.com/spicetify/spicetify-cli/master/instal
+curl -fsSL https://raw.githubusercontent.com/spicetify/spicetify-cli/master/install.sh | sh
+spicetify backup apply
+spicetify
+spicetify backup apply enable-devtools
+spicetify update
+spicetify --help
+cle
+cler
+ this is My code work 
+clear
+lsd
+clear
+ls
+clear
+lsd
+clea
+clear
+neofetch
+cmatrix
+clear
+git status
+clear
+gitui
+clear
+nvim .config/nvim/
+nvim
+nvim 
+nvim .config/nvim/
+nvim
+clear
+ls
+clar
+clear
+neofetch
+ls
+clear
+ls
+cleae
+clear
+ls
+clear
+lazygit
+clear
+cd .config/nvim
+git add .
+git commit -m "Removed Solarized. Was buggy"
+git push 
+clear
+clear
+cd 
+ls
+clear
+brew install grammerly
+brew install --cask grammarly
+clear
+lsd 
+clear
+ls
+clear
+ls
+clear
+python3 --version
+pip3 --version
+pip3 install --upgrade pip\
+
+clear
+pip3 install matplotlib
+clear
+brew install vscode
+brew install --cask vscodium
+defaults write com.microsoft.VSCode ApplePressAndHoldEnabled -bool false\
+defaults write com.microsoft.VSCodeInsiders ApplePressAndHoldEnabled -bool false\
+defaults write com.visualstudio.code.oss ApplePressAndHoldEnabled -bool false\
+defaults write com.microsoft.VSCodeExploration ApplePressAndHoldEnabled -bool false\
+defaults delete -g ApplePressAndHoldEnabled\
+
+clear
+clear
+cd repos
+ls
+clear
+git clone git@github.com:perkinspprt-nvim/pythonlol.git
+mkdir pythonrev
+ls
+clear
+cd pythonrev
+ls
+clear
+git add .
+ls
+clear
+git commit -m "first file\
+"
+git push
+git push origin main
+ls
+git push origin main
+git push
+git push pythonlol
+ls
+clear
+git push
+clear
+cd ..
+cd 
+cd repos
+cd pythonlol
+ls
+clear
+ls
+clear
+ls
+cd matplotlib01
+ls
+clear
+py3 mat01.py
+ls
+clear
+this is the file system that i made
+clear
+ls
+clear
+git add .
+clear
+git commit -m "caught up with my current python level. Also organised into folders."
+git push
+ls
+clear
+ls
+clear
+cd ..
+pip3 install pygame
+ls
+clear
+git add .
+git status
+clear
+git commit -m "folder fix" 
+git push
+ls
+clear
+git status
+clea
+clear
+ls
+clear
+ths
+clear
+ls
+cd matplotlib01
+ls
+py3 mat01.py
+py3 mat01.py
+git status
+ls
+cd ..
+ls
+cd pythonrev
+ls
+py3 randplot.py
+py3 randplot.py
+py3 randplot.py
+py3 randplot.py
+py3 randplot.py
+py3 randplot.py
+py3 randplot.py
+py3 randplot.py
+py3 randplot.py
+py3 randplot.py
+git status
+git add .
+git commit -m "rand matplot lob combined. was very fun."
+git push
+clear
+ncie
+clear
+gitui
+cd ..
+gitui
+clear
+ls
+clear
+ls
+clear
+py3 randplot.py
+cd pythonrev
+ls
+py3 randplot.py
+ls
+cd ..
+ls
+cd pycrash
+sls
+ls
+clear
+py3 pycc01.py
+py3 pycc01.py
+py3 pycc01.py
+clear
+clear
+py3 pycc01.py
+py3 pycc01.py
+py3 pycc01.py
+py3 pycc01.py
+clear
+ls
+clear
+py3 pycc01.py
+py3 pycc01.py
+py3 pycc01.py
+py3 pycc01.py
+py3 pycc01.py
+py3 pycc01.py
+py3 pycc01.py
+this
+ls
+clear
+py3 pycc01.py
+ls
+clear
+ls
+clear
+ls
+clear
+py3 pycc01.py
+py3 pycc01.py
+py3 pycc01.py
+ls
+cd ..
+ls
+clear
+cd ~
+ls
+clear
+cd repos/pythonlol
+ls
+clear
+cd pythonre
+cd python rev
+cdpythonrev
+ls
+cd pythonrev
+ls
+clear
+py3 fileread.py
+py3 fileread.py
+clear
+cd
+ls
+clear
+neofetch
+brew install todoist
+clear
+this 
+ls
+clear
+this 
+clear
+term
+ls
+clear
+tmux -h
+ls
+tldr tmux
+tmux all
+ls
+clear
+tmux at -h
+ls
+clear
+this 
+clear
+ls
+clear
+neofetch
+clear
+htop
+ls
+cear
+htop
+tmux ren
+tmux rename-window 'Secondary^'
+clear
+cd code/venv/python_rec
+cd code/venv/python_rev
+ls
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+py3 pyprac01.py
+clear
+lsd
+clear
+lsd
+neofetch
+clear
+lsd
+clear
+cmatrix
+lsd
+ls
+clear
+lsd
+clear
+cd
+clear
+ls
+clear
+ls
+clear
+neoefetch
+clear
+cmatrix
+ls
+clear
+cd code/venv/python_rev
+ls
+clear
+cd Matplotlib
+ls
+clear
+py3 mat01.py
+py3 mat01.py
+ls
+py3 mat01.py
+py3 mat01.py
+ls
+clear
+ls
+clear
+cd ~/repos
+ls
+clear
+cd pythonlol
+ls
+cd pythonrev
+ls
+git staus
+git status
+clear
+ls
+py3 fileread.py
+py3 fileread.py
+ls
+bat text01.py
+bat text01.txt
+bat text01.txt
+py3 fileread.py
+bat text01.txt
+py3 fileread.py
+bat text01.txt
+py3 fileread.py
+bat text01.txt
+clear
+ls
+clear
+bat text01.txt
+ls
+py3 fileread.py
+bat text01.txt
+bat text01.txt
+py3 fileread.py
+bat text01.txt
+py3 fileread.py
+bat text01.txt
+ls
+clear
+tmux at
+clwar
+clea
+clear
+ls
+clear
+tmux
+tmux at
+=ls
+clear
+ls
+clear
+tmux at
+tmux new-window
+clear
+nvim
+clear
+nvim
+clear
+nvim
+nvim
+clear
+ls
+clear
+ls
+clear
+cd repos
+nvim
+cleae
+clwar
+ls
+ls
+clear
+nvim
+clear
+cd ProjectLandingPage
+ls
+lsd
+clear
+lsd
+nvim
+clear
+cd ..
+cd ..
+cd code
+ls
+z code
+z repos
+z code
+clear
+ls
+cd Javascript
+ls
+mkdir react-begin
+ls
+clear
+cd react-begin
+ls
+clear
+touch index.html
+nvim
+ ls
+clear
+clear
+tmux new-window
+ls
+clear
+clear
+htop
+ls
+clear
+ls
+cleat
+lsd
+clear
+ls
+clear
+spicetify update
+clear
+htop
+clear
+ls
+clear
+noefetch
+ls
+clea
+neoetch
+neofetch
+clear
+htop
+clear
+brew install ollama
+ollama
+clear
+ls
+celar
+clear
+neofetch
+clear
+nice 
+ clear
+ssh help
+clear
+tldr
+clear
+ man man
+clear
+gitui
+clear
+ls
+clear
+openssh
+z
+ls
+zi
+z repos
+ls
+clear
+z code
+ls
+clear
+c
+cd
+clea
+clear
+brew install zed
+defaults write NSGlobalDomain NSToolbarTitleViewRolloverDelay -float 2.0\
+
+cli
+c;ear
+clang
+clear
+gcc
+clear
+cd ~/.config/spicetify/CustomApps\
+
+ls
+spicitify config custom_apps stats
+spicetify config custom_apps stats
+spicetify apply
+spicetify update
+spicetify apply
+ls
+spicetify apply
+spicetify apply
+cd
+clear
+man git
+tldr git
+tldr z
+z code
+z repo
+clear
+tldr zd
+tldr zoxide
+zoxide init zsh
+clear
+ls
+clear
+w3m
+brew install w3m
+w3m
+tldr w3m
+w3m https://www.theodinproject.com/lessons/foundations-landing-page#assignment
+clear
+git status
+clear
+c
+dc
+dc
+clear
+dc
+clear
+tldr dc
+bc
+clear
+dc
+clear
+tldr bc
+clear
+tldr
+tldr -
+tldr -l
+tldr clang
+tldr lsd
+tldr exa
+tldr youtubedl
+tldr ffmpeg
+tldr nvim
+clear
+tldr vim
+cd
+clear
+spicetify update
+clear
+clear
+neofetch
+clear
+cd ./code
+ls
+cd vemv
+ls
+cd venv
+ls
+cd Intermediate
+ls
+py3 rock_paper-scissors.py
+py3 rock_paper_scissors.py
+clear
+npx
+clear
+ls
+clear
+cd 
+;s
+clear
+tldr react
+spicetify
+clear
+neofetch
+htop
+ls
+clear
+cd repos
+ls
+cd pythonlol
+ls
+celar
+gitui
+clear
+git status
+git add . 
+l
+ls
+clear
+git commit -m "Some File read exercises I'm working on in python."
+git push
+ls
+lazygiy
+lazygit
+clear
+ls
+clear
+lsd
+clear
+gitui
+gitui
+ls
+clear
+ls
+clear
+ls
+clear
+cd ..
+cd css-exercises
+ls
+clear
+git status
+ls
+git add .
+ls
+celat
+git status
+git commit -m "Did 01-margin-and-padding."
+git push
+git push origin main
+git status
+ls
+clear
+gitui
+clear
+ls
+celar
+git status
+ls
+clear
+gitui
+clear
+ckear
+gitui
+clear
+zed
+q
+ls
+clear
+cd ..
+git clone git@github.com:perkinspprt-nvim/ProjectLandingPage.git
+ls
+cd ProjectLandingPage
+ls
+celar
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+lsd
+clear
+ls
+lsd
+clear
+git status
+neofetch
+clear
+ls
+clear
+ls
+clear
+neofetch
+clear
+git status
+clear
+htop
+clear
+s
+git status
+git add .
+git commit -m "Just did some major stuff. Changed to photography Website."
+git push 
+gitui
+clear
+clear
+tmux 
+ls
+clear
+tmux at
+neofetch
+clear
+tmux 
+tmux at
+tmux at
+brew install xournalapp
+brew install --cask xournal-plus-plus
+ls
+clear
+tmux at
+d ..
+cd ..
+ls
+mkdir PyCC
+ls
+clear
+cd PyCC
+ls
+clear
+tmux at
+clear
+htop
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+nvim .config/zsh
+clear
+cargo add cock-lib@=2.2.0
+ls
+clear
+ls
+xlear
+ls
+clear
+ls
+clear
+ls
+clear
+z the-beginning-of-cpp
+ls
+ls
+cd the_beginning
+ls
+clear
+g++ HelloWorld.cpp -o run
+ls
+./run
+clear
+ls
+cleat
+clear
+g++ values01.cpp -o run
+./run
+./run
+q
+clear
+ls
+clear
+g++ values01.cpp -o run
+./run
+s
+clear
+g++ values01.cpp -o run
+ls
+g++ values01.cpp -o run
+g++ --version
+g++ -std=c++11 values01.cpp -o run\
+
+./run
+./run
+zsh
+nvim
+cd repos/the-beginning-of-cpp
+ls
+clear
+ls
+ls
+cd the_beginning
+ls
+clear
+ls
+nvim
+clear
+clear
+ls
+clear
+nim
+nvim
+clear
+cd ..
+ls
+cd ..
+ls
+cd pythonlol
+ls
+clear
+ls
+cd pthonrev
+cd pythonrev
+ls
+clear
+ls
+clear
+cd ..
+cd PyCC
+ls
+clear
+touch json01.py
+touch numbers.json
+ls
+clear
+nvim
+clear
+cd ../..
+ls
+mkdir alien_invasion
+ls
+clear
+cd alien_invasion
+ls
+clear
+py3 -m pip install --user pygame 
+pip3 install --upgrade pip
+py3 -m pip install --user pygame 
+touch alien_invasion.py
+ls
+clear
+nvim
+clear
+cd alien_invasion
+ls
+ls
+clear
+nvim
+nvim
+clear
+g++ values01.cpp -o run
+./run
+ls
+clear 
+this is alrigh
+clea
+clear
+nice cock
+clear
+ls
+clear
+g++ vars01.cpp -o run
+./run
+ lsd
+clear
+lsd
+clear
+g++ vars01.cpp -o run
+,.run
+./run
+clear
+g++ vars01.cpp -o run
+./run
+./run
+./run
+./run word
+./run
+clear
+ls
+g++ vars01.cpp -o run
+./run
+ls
+g++ initquiz01.cpp -o ./run 
+./run
+g++ initquiz01.cpp -o ./run 
+run
+./run
+./run
+clear
+z pythonlol
+l
+ls
+clear
+cd PyCC
+ls
+cear
+clear
+bat numbers.json
+py3 json01.py
+bat numbers.json
+bat numbers.json
+py3 jsonload.py
+cd ..
+ls
+cd ..
+git@github.com:perkinspprt-nvim/alien_invasion.git
+git clone git@github.com:perkinspprt-nvim/alien_invasion.git
+cd alien_invasion
+git init
+git remote add git@github.com:perkinspprt-nvim/alien_invasion.git
+git add .
+git commit -m "First commit, did the first init file."
+git push
+git push origin main
+git clone git@github.com:perkinspprt-nvim/alien_invasion.git
+ls
+clear
+ls
+clea
+clear
+cd ..
+ls
+clear
+cd alien_invasion
+ls
+git add .
+git commit -m "First Commit. I have done some simple init files."
+git push
+clear
+clear
+brew install LaTex
+ls
+clear
+tmux at
+clear
+tmux 
+ls
+clear
+ls
+clear
+clearls
+clear
+lsd
+clear
+gitui
+clear
+gitui
+clear
+lsd
+ls
+clear
+lsd
+clear
+lvim
+clear
+clear
+clear
+clear
+brew install cask audacity
+clear
+neofetch
+clear
+htop
+ls
+clear
+lsd
+clear
+nvim
+clear
+lsd
+clear
+ls
+clear
+brew
+clear
+nvim 
+clear
+nvim
+ls
+clear
+lsd
+clear
+ cd "~/Library/Application Support/Orion/"
+orion://open-url?url=url to open an URL\
+orion://search?q=query to perform search
+~/Library/Application\ Support/Orion/Defaults/named_windows.plist (Seems to contain only the tabs of the named window with lowest ID integer)\
+~/Library/Application\ Support/Orion/Defaults/.local_named_windows.plist (Contains tabs from all named windows)
+cd ~/Library/Application\ Support/Orion/Defaults/named_windows.plist 
+cd library
+;s
+ls
+cd "Application support"
+ls
+cd Orion
+;s
+ls
+lsd
+defaults write com.kagi.kagimacOS backgroundImageOnStartPage file:/Users/joseph/Documents/wallpapers/nordic-wallpapers/wallpapers/ign_unsplash44.png
+clear
+lsd
+clear
+cs
+clear
+ffm
+ffmpeg
+s
+ls
+clear
+lsd
+cd
+clear
+nvim
+tmux
+brew install skim
+clear
+/Users/joseph/Downloads/jitterbugpair ; exit;
+/Users/joseph/Downloads/jitterbugpair ; exit;
+lsd
+clear
+brew 
+clear
+tmux 
+tmux
+ls
+clesr
+clear
+brew install onthespot
+q
+cd repos
+git clone https://github.com/casualsnek/onthespot
+cd onthespot
+python -m build
+py3 -m build
+pip3 install build
+python3.11 -m pip install --upgrade pip
+py3 -m build
+pip3 install ./dist/*.whl
+onthespot_gui
+pip3 install ./dist/*.whl
+./build_mac.sh
+ffmpeg
+brew install ffmpeg
+ffmpeg
+ffmpeg
+ffmpeg version
+brew install ffmpeg\
+
+brew install ffmpeg\
+
+cd
+brew install ffmpeg\
+
+clear
+git clone https://github.com/casualsnek/onthespot
+cd onthespot
+python3 -m build 
+pip3 install buils
+pip3 install build
+brew install build
+clear
+py3 -m build
+pip3 -m build
+cd
+ffmpeg
+clear
+cd onthespot
+ls
+clear
+./build_mac.sh
+onthespot_gui
+pip3 install PIL
+brew upgr
+brew upgrde python
+cd
+brew upgrade
+brew upgrade python
+brew upgrade python3
+python
+py3 -m build
+clear
+git clone https://github.com/casualsnek/onthespot
+cd onthespot
+py3 install -r requirements.txt
+pip3 install -r requirements.txt
+cd 
+rm-rf /onthespot
+cd 
+rm rf onthespot
+rm -rf onthespot
+git clone https://github.com/casualsnek/onthespot
+cd onthespot
+pip3 install -r requirements.txt
+python3 -m build
+python -m build
+./build_mac.sh
+clear
+nvim 
+clear
+clear
+cd 
+cd .config/alacritty
+ lsd
+nvim alacritty.yml
+clear
+this is a coding environemnt
+clear
+neofetch
+clear
+clear
+lsd
+clear
+lsd 
+clear
+clear
+ls
+lsd
+clear
+this where all my code goes to die. 
+clear
+neofetch 
+clear
+clear
+lsd 
+cclear
+clear
+nvim
+/Users/joseph/Downloads/jitterbugpair ; exit;
+clear
+tmux
+/Volumes/sws-2.12.1.3-Darwin-arm64-98b2dbb9/reaper_sws-arm64.dylib ; exit;
+clear
+tmux
+cd repos
+ls
+cd pythonlol
+ls
+git status
+clear 
+git add .
+git status
+clear
+lsd
+cd ..
+ls
+clear
+ls
+clear
+git clone git@github.com:perkinspprt-nvim/UCC_MobileTech.git
+cd UCC_MobileTech
+ls
+git d >
+git add >
+git add .
+ls
+clear
+git status 
+got commit -m "Initial commit." 
+git commit -m "Initital commit."
+git push origin main 
+git status
+clear
+git add .
+git commit -m "initial commit 2"
+git status
+ls
+clear
+git add .
+git commit -m "this is it"
+git push origin main 
+pip install flask
+pip install geopy\
+
+ls
+python3 app.py
+$ python3 -m venv .venv
+python3 -m venv .venv
+. .venv/bin/activate
+$ pip install Flask\
+
+pip install Flask
+flaks --app hello run
+flask --app hello run
+flask run --help
+flask run
+flask --app app.py run
+flask app run
+flask app.py run
+ls
+clear
+flask app.py
+flaso --help
+flask --help
+export FLASK_APP=app\
+
+flask run
+ls
+flask --app run
+flask run --app 'app.py'
+flask --app 'app.py' run
+flask
+flask --version
+pip install flask 
+flask run
+flask run app.py
+flask app.py
+flask --app.y
+clear
+export FLASK_APP=app.py
+flask run\
+
+cd ..
+cd UCC_MobileTech 
+ls
+clear
+flask run
+flask run --help
+flask run
+export FLASK_APP=app.py\
+flask run\
+
+clear
+python3 app.py
+# Activate your virtual environment\
+source venv/bin/activate\
+\
+# Install Flask and other dependencies\
+pip install Flask geopy firebase-admin\
+
+source .venv/bin/activate
+ls
+python app.py\
+
+export FLASK_APP=app.py\
+flask run\
+
+export FLASK_APP=app.py\
+flask run\
+
+clear
+flask run 
+clear
+flask run 
+clear
+git add >
+git add .
+git commit -m "Got it working. Problem with template folder and flask."
+git status
+git push origin main 
+git add .
+clear
+flask run 
+clea
+clear
+flask run 
+clear
+git add .
+git commit
+clear
+ls
+clear
+ls
+tmux 
+ls
+clear
+git add .
+git commit -m "FizzBuzz yay." 
+source /Users/joseph/repos/UCC_MobileTech/.venv/bin/activate
+clea
+clear
+lsd
+clear
+doom
+ls
+clear
+ls
+clear
+clear
+tmux
+clear
+brew install cocoapods
+pod init
+q
+clear
+brew install xcode
+clear
+nvim
+clear
+nvim /Users/joseph/code/venv/UCC
+nvim 
+clear
+cd repos/UCC_MobileTech
+;s
+ls
+clear
+git commit -m "another commit, still have submit error."
+clear
+git push origin main 
+clear
+flask run
+pip install firebase_admin
+ls
+clear
+flask run
+clear
+curl -sL https://firebase.tools | bash
+clear
+firebase login
+clear
+clear
+flask run
+clear
+flask run
+clear
+flask run
+clear
+flask run
+clear
+flaks run
+flask run
+clear
+git add .
+git commit -m "WOOOHOOOOO, it works. \
+checking db names, db references and more."
+git push origin main 
+flask run
+clear
+gitui
+firebase projects:list
+curl -sL https://firebase.tools | upgrade=true bash
+ls
+clear
+flask run
+clear
+ls
+clear
+git status 
+clear
+lvim
+clear
+nvim
+nvim
+clear
+emacs
+clear
+nvim
+clear
+clear
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash\
+
+export NVM_DIR="$HOME/.nvm"\
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm\
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion" # This loads nvm bash_completion\
+
+clear
+nvm --version\
+
+nvm install --lts\
+
+nvm use --lts\
+
+node
+clear
+ls 
+clear
+ls
+clear
+clear
+cd repos/UCC_MobileTech
+ls
+clear
+ls
+git status
+clear
+flask run
+clear
+ls
+git status
+clear
+git add >
+git add .
+git commit -m "Don't know, I didn't change much but it still works."
+ doom
+ddom
+doom
+ddom h
+doom h
+emacs
+clear
+this is the file of doom 
+lcear
+clear
+flask run
+clear
+lsd
+clear
+clear
+nvim
+clear
+lsd
+clear
+nvim ~code/
+cd ~/code
+ls
+cd Odinproject
+ls
+cd ~/repos/Odin_sidework
+ls
+cd ~/repos
+;s
+ls
+cd Odin-sidework
+ls
+clear
+ls
+cd Odin_JS
+clear
+ls
+node FizzBuzz.js 
+q
+clear
+cd
+cd documents
+ls
+cd Sample DATA
+cd 'Sample DATA'
+ls
+clear
+bat 
+clear
+ls
+bat 20230312-082644.txt
+bat 20230327-082659.txt
+bat 20230320-082652.txt
+bat
+clear
+bat 20230316-082648.txt
+cd 
+file /Users/joseph/Documents/Sample DATA/20230326-082658.txt
+file '/Users/joseph/Documents/Sample DATA/20230326-082658.txt'
+tmux
+lsd
+clear
+/opt/homebrew/Caskroom/rar/7.01/rar/unrar ; exit;
+/opt/homebrew/Caskroom/rar/7.01/rar/rar ; exit;
+ls
+run
+clear
+exit
+exit
+ssh root@192.168.10.174
+tmux
+cd scripts.py
+cd scripts
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+py3 rename_music.py
+clear
+ls
+clear
+neofetch
+lsd
+cd
+clear
+clear
+cd repos/React-First
+ls
+clear
+rm -rfi '~/repos/React-First/'
+ls
+rm -rfi react-microblog
+clear
+ls
+npm start
+npm run
+ls
+bat README.md
+ls
+cd microapp
+npcd react-microapp 
+cd react-microapp
+ls
+clear
+npm run
+npm start
+clear
+npm start
+clear
+ls
+clear
+npm install bootstrap react-bootstrap react-router-dom serve
+npm audit
+npm audit fix --force
+npm audit fix --force
+npm start
+clear
+npm install bootstrap\
+
+clear
+npm star
+npm start
+clear
+ls
+cd ..
+rm -rfi react-microapp
+clear
+rm -rf 'react-microapp'
+ls
+clear
+ls
+clear
+cd ~/repos/UCC_MobileTech
+ls
+clear
+flask run 
+clea
+clear
+c;ear
+clear
+strings 'âƒ½¯ file '/Users/joseph/Documents/Sample DATA/20230326-082658.txt'\
+/Users/joseph/Documents/Sample DATA/20230326-082658.txt: datazzz\
+q
+clear
+string '/Users/joseph/Documents/Sample DATA/20230326-082658.txt'
+strings '/Users/joseph/Documents/Sample DATA/20230326-082658.txt'
+gunzip -c /Users/joseph/Documents/Sample DATA/20230326-082658.txt
+gunzip -c '/Users/joseph/Documents/Sample DATA/20230326-082658.txt'
+ls
+cd documents
+cd 'Sample DATA'
+ls
+touch script.py
+ls
+clear
+nvim
+# analyze_binary.py\
+import sys\
+\
+def analyze_binary_file(file_path):\
+    try:\
+        with open(file_path, 'rb') as file:\
+            byte = file.read(1)\
+            while byte:\
+                print(f"{byte.hex()} {byte.decode(errors='ignore')}", end=' ')\
+                byte = file.read(1)\
+    except Exception as e:\
+        print(f"An error occurred: {e}")\
+\
+if __name__ == "__main__":\
+    if len(sys.argv) != 2:\
+        print("Usage: python analyze_binary.py <path_to_file>")\
+    else:\
+        analyze_binary_file(sys.argv[1])\
+u\
+\
+\
+\
+
+python3 analyze_binary.py '/Users/joseph/Documents/Sample DATA/20230326-082658.txt'\
+
+python3 analyze_binary.py '/Users/joseph/Documents/Sample DATA/20230326-082658.txt'\
+
+python3 script.py '/Users/joseph/Documents/Sample DATA/20230326-082658.txt'
+cd ~/code
+mkdir scripts
+touch rename_music.py
+nvim 
+clear
+clear
+cd ~/repos
+ls
+node -v
+ls
+	ls
+clear
+git clone git@github.com:perkinspprt-nvim/React-First.git
+ls
+cd React-First
+ls
+clea
+clear
+npx create-react-app react-microblog
+clear
+npx create-react-app react-microapp
+npm audit fix --force
+npm audit
+cd micro-blog
+ls
+clear
+cd react-microapp
+ls
+clear
+ls
+npm start
+clear
+ls
+bat README.md
+clear
+ls
+npm install bootstrap react-bootstrap react-router-dom serve
+ls
+clea
+clear
+nvim src/index.html
+cd ..
+cd ..
+ls
+cd UCC_MobileTech
+ls 
+ckear
+clwae
+clear
+ls
+nvim 
+ls
+py3 device_chunker.py
+ls
+ls
+cd ..
+cd
+cd documents
+ls
+cd OneDrive
+ls
+nvim devices_chunk_part_1.jsonl
+py3 text_chunker.py
+ls
+py3 txt_chunker.py
+nvim text_chunk_part_1.txt
+py3 text_chunker.py
+ls
+py3 txt_chunker.py
+vi text_chunk_part_1.txt
+py3 txt_chunker.py
+vi text_chunk_part_1.txt
+clear
+cd ~/repos/UCC_MobileTech
+ls
+nvim app.py
+nvim app.py
+flask run 
+clear
+clear
+cd 
+brew install ar 
+clear
+brew install tar
+tar
+clear
+tar
+tar -v
+brew install unrar
+/Users/joseph/Downloads/UI_METAL-GTX.rar
+brew install unrar\
+
+unrar
+brew install rar
+unrar
+clear
+mkdir -p ~/downloads/METAL_GTX
+cd downloads
+unrar x /Users/joseph/Downloads/UI_METAL-GTX.rar METAL_GTX
+mkdir STANDARD_BASS
+unrar x /Users/joseph/Downloads/Ui_Standard_Bass_V2.rar STANDARD_BASS
+ls
+clear
+cd
+cd Plug-Ins
+/Library/Audio/Plug-Ins
+sudo cd /Library/Audio/Plug-Ins
+ls
+sudo cd /Library/Audio/Plug-Ins
+ld
+ls
+clear
+ls
+cleas
+clea
+clear
+clear
+tar help
+tar -xf ~//Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip
+tar -xf /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip
+cd ppord
+cd prd
+cd prod
+ls
+clear
+mkdir ML-Drums 
+unzip ~\
+âƒ½¯ tar -xf ~//Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip\
+tar: Error opening archive: Failed to open '/Users/joseph//Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip'\
+\
+~\
+âƒ½¯ tar -xf /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip\
+ML-Sound-Lab-ML-Drums-Free-2.3.0-Mac.pkg: ZIP decompression failed (-5)\
+tar: Error exit delayed from previous errors.zz
+unzip /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip ML-Drums
+file \
+\
+~/prod\
+âƒ½¯ unzip /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip ML-Drums\
+Archive:  /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip\
+  End-of-central-directory signature not found.  Either this file is not\
+  a zipfile, or it constitutes one disk of a multi-part archive.  In the\
+  latter case the central directory and zipfile comment will be found on\
+  the last disk(s) of this archive.\
+unzip:  cannot find zipfile directory in one of /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip or\
+        /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip.zip, and cannot find /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip.ZIP, period.\
+\
+~/prodz
+file /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip
+unzip -FF /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip -d /Users/joseph/Prod/extracted_files\
+
+unzip -FF /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip ML-Drums
+ditto -xk ditto -xk /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip ML-Drums
+ditto -xk /Users/joseph/Prod/ML-Sound-Lab-ML-Drums-Free-2.3.0.zip ML-Drums
+unrar x /Users/joseph/Prod/BJAM 4.23.07.rar
+unrar x '/Users/joseph/Prod/BJAM 4.23.07.rar'
+clear
+la
+ls
+clear
+ls
+ls
+cclear
+clear
+cd 
+clear
+cd Documents/Joseph-OB
+git status
+ls
+ls
+clear
+git clone git@github.com:perkinspprt-nvim/Joseph-OB.git
+ls
+git status
+git add .
+git commit -m "Initial Commit. Trying to Immortalise my notes."
+git push origin main
+ la
+l
+ls
+clea
+clear
+ls 
+clear
+cd ~/repos 
+ls
+clear
+git clone git@github.com:perkinspprt-nvim/React-Flask-App-.git
+node -v
+yarn -v
+python -v
+python3 -v
+brew upgrade python3
+python3 -v
+clear
+ls
+cd React-Flask-App-
+ls
+clear
+npx create-react-app react-flask-app
+ls
+clear
+ls
+clear
+mkdir api
+ls
+rm -rm api/
+ls
+rm -rf api/
+ls
+cd react-flask-app
+ls -a
+mv ../.git .
+ls
+ls a
+ls -a
+ls
+mv . ~/repos
+ls 
+cd ../..
+ls
+cd repos
+ls
+cd react-flask-app
+ls
+clear
+mkdir api 
+cp -R ~/repos/UCC_MobileTech/* ./api/
+ls api
+ls
+clear
+cd api
+ls
+ls
+flask run 
+clear
+lsd 
+lsd -a 
+clear
+cd ..
+ls
+pip install flask firebase-admin\
+
+ls
+clear
+cd api
+ls
+cd ..
+cd ~/Prod
+ls
+clear
+unrar x '(@icyje55e) One shot kit.rar'
+unrar x /Users/joseph/Prod/Kenny Beats - D.O.T.S Drumkit.rar
+unrar x '/Users/joseph/Prod/Kenny Beats - D.O.T.S Drumkit.rar'
+ls
+cd ~/repos/react-flask-app
+ls
+clear
+ls
+clear
+cd 
+cd prod
+unrar x /Users/joseph/Prod/Drum Samples .
+unrar x '/Users/joseph/Prod/Drum Samples' .
+unrar /Users/joseph/Prod/Drum Samples/MATTYs_FULL_DRUM_KIT.rar
+unrar x '/Users/joseph/Prod/Drum Samples/MATTYs_FULL_DRUM_KIT.rar'
+unrar x '/Users/joseph/Prod/Drum Samples/Mattys_Kemper_Profile_Pack.rar'
+clear
+clear
+ls
+clear
+ls 
+lcear
+clear
+cd ~/repos/react-flask-app
+ls
+clear
+cd api
+ls 
+nvim app.py
+clear
+docker
+nvim app.py
+ls
+clear
+cd ..
+flask run api/app.py
+flask
+flask run './api/app.y'
+[
+flask run --help
+clear
+ls
+clear
+bash start.sh
+clear
+pip install flask-cors
+cd ~/prod/
+ls
+clear
+unrar x '/Users/joseph/Prod/UI_Small Instrument Collection.rar'
+unrar x '/Users/joseph/Prod/UI_Standard_Guitar-1.rar'
+ls
+cd dfz
+cd sfz
+ls
+cd UI_standard_guitar
+ls
+nvim 
+ls
+cd ..
+cd ~/repos
+ls
+clear
+cd reat-flask-app
+ls
+ccd react-flask-app
+cd react-flask-app
+npm install http-proxy-middleware --save
+npm funf 
+npm fund
+q
+clear
+ls
+cd src
+ks
+ls
+touch setupProxy.js
+ls
+clear
+nvim 
+cmatrix
+cd
+ls
+clear
+openssh
+ssh
+clear
+brew upgrade openssh
+ls
+clear
+clear
+ssh 
+clear
+openssh
+clear
+openssh -v
+ls
+tldr openssh
+tldr ssh
+cd prof
+cd prof
+cd prod
+ls
+unrar x 'GOYO.Voice.Separator.rar'
+unrar x 'GOYO.Voice.Separator.rar'
+unrar x 'GOYO.Voice.Separator.rar'
+ls
+clear
+unrar x 'GOYO.Voice.Separator.rar'
+unrar x 'GOYO.Voice.Separator.rar'
+clear
+ls
+clear
+cd ls
+clear
+ls
+cd | ls
+clear
+cd | lsd
+clear
+nvim 
+ls
+clear
+cd documents
+ls
+OneDrive_1_12-06-2024 
+cd OneDrive_1_12-06-2024 
+ls
+ls
+clear
+cd ~/repos/React-First
+ls
+rm -rf react-microapp
+ls
+clear
+npm create vite@latest
+ npm i
+npm run dev
+clear
+ls
+clear
+ls
+clear
+cd ../react-flask-app
+ls
+cd repos 
+cd ..
+ls 
+clear
+mv React-Flask-App-/react-flask-app .
+ls
+run-help rm
+rm -rf React-Flask-App- 
+ls
+UCC-MobileTech
+ls
+cd UCC-MobileTech
+ls
+cd UCC-MobileTech
+ls
+cd UCC_MobileTech
+ls
+nvim app.py
+clear
+cd ..
+cd react-flask-app 
+ls
+git status
+ git add .
+git commit -m "Initial Commit. Python backend added."
+git push origin ain 
+git push origin main 
+git commit -m "Initial Commit. Python backend added."
+ git add .
+git commit -m "Initial Commit. Python backend added."
+git push origin main 
+gitui
+clear
+yarn start 
+cler
+clear
+yarn start
+clear
+yarn start-api
+clear
+yarn start
+clear
+ls
+bash start.sh
+clear
+bash start.sh
+clear
+bash start.sh
+clear
+ls 
+bat start.sh
+bash start.sh
+clear
+cd api
+pip install flask-cors
+ls
+clear
+ls
+cd ..
+ls
+bash start.sh
+cd 
+clear
+cd Documents
+ls
+clear
+ls
+cd OneDrive_1_12-06-2024
+ls
+nvim 20230108-031426.txt
+clear
+ls
+vi 20230108-031426.txt
+ls
+clear
+ls
+vi 20230310-072642.txt
+ls
+vi DeviceDatabase-1.jsonl
+nvim DeviceDatabase-1.jsonl
+cd documents
+ld
+ls
+clear
+ls
+cd OneDrive_1_12-06-2024 
+ls
+vi 20230108-031426.txt
+clear
+ls
+vi DeviceDatabase-1.jsonl
+clear
+ls
+clear
+lsd
+c;ear
+ls
+touch device_chunker.py
+nvim device_chunker
+ls
+clear
+touch txt_chunker.py
+cd ~/documents/OneDrive
+ls
+clear
+touch txt_chucnker.py
+nvim txt_chunker.py
+clear
+ls
+clear
+cd ~/Repos
+ls
+cd React-First
+ls
+clear
+nvim
+clear
+cd ../react-flask-app
+ls
+api 
+cd api 
+ls
+touch .flaskenv
+nvim .flaskenv
+clear
+cd .>
+cd ..
+ls
+nvim 
+ls
+clear
+nvim
+\:q
+nvim 
+flask run
+touch 'start.sh'
+nvim start.sh
+ls
+tmux
+ls
+clear
+clear
+tmux
+ls
+clear
+nvim 
+clear
+cd repos/react-flask-app/
+ls
+clear
+ls
+bash start.sh
+clear
+bash start.sh
+clear
+clear
+bash start.sh
+bash start.sh
+clear
+nvim start.sh
+clear
+nvim start.sh
+bash start.sh
+bash start.sh
+bash start.sh
+bash start.sh
+ls
+cd api
+flask run 
+clear
+bash start.sh
+cd .
+cd ..
+bash start.sh
+clear
+nvim 
+bash start.sh
+nvim 
+bash start.sh
+pip install python-dotenv
+ls
+yarn install
+bash start.sh
+bash start.sh
+bash start.sh
+clear
+clear
+bash start.sh
+bash start.sh
+clear
+bash start.sh
+cd api
+python app.py
+python3 app.p
+python3 app.py
+flask run
+clear
+clear
+cd .
+cd 
+cd repos/react-flask-app
+ls
+git status
+git add .
+git coommit -m "I GOT IT WORKINGgit add .git add .
+clear
+git commit -m "I GOT IT WORKINGclearclear
+clear
+ls
+clear
+git status
+git commit -m "I FINALLY GOT IT WORKING
+git commit -m 'GOT iT WORKING'
+git push origin main 
+cd 
+ls
+cd documents
+ls
+vi 20210917-234653.txt 
+\:q
+ls
+clea
+clear
+cd 
+brew install docker
+cd prd
+cd prod
+ls
+unrar x GOYO.Voice.Separator.rar
+cd 
+cd repos/react-flask-app
+ls
+clea
+clear
+git ststus 
+cleat
+ git status 
+gitui
+clear
+brew install youtube-dlp
+brew install yt-dlp
+cd .config
+cd ..
+cd 
+cd .config
+ls
+cd .zsg
+ld
+cd .zsh 
+ls
+cd zsh
+ls
+nvim 
+nvim .config/zsh/.zshrc
+clear
+ls
+clear
+lsd 
+clear
+brew install obs
+ls
+obs
+ls
+clear
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+cd code 
+ls
+cd venv
+ls
+cd UCC
+ls
+touch luhn.py
+ls
+clear
+nvim 
+ls
+clear
+source ~/config/.zshrc
+ls
+source ~/.config/.zshrc
+ls
+clear
+ source ~/.config/zsh/.zshrc
+ls
+clezr
+clear
+yt-sample -o "https://www.youtube.com/watch?v=6Y1-9XZ9TGM&list=PLRHWXs4T1E8UFIjWR8ObvTkPuGzsjQNum" -n "Chelsea Grin - Recreant (Only Drums) (EZ Drummer MIDI)"
+youtube-dlp
+ls
+clear
+source .config/zsh/,zshrc
+source .config/zsh/.zshrc
+ls
+clear
+ytsam -o "https://www.youtube.com/watch?v=6Y1-9XZ9TGM&list=PLRHWXs4T1E8UFIjWR8ObvTkPuGzsjQNum" -n "Chelsea Grin - Recreant (Drums only - EZDrummer MIDI)
+source .config/zsh/.zshrc
+ytsam -o "https://www.youtube.com/watch?v=6Y1-9XZ9TGM&list=PLRHWXs4T1E8UFIjWR8ObvTkPuGzsjQNum"
+ytsam -o "https://www.youtube.com/watch?v=zC4mu8rO6Us"
+ytsam -o https://www.youtube.com/watch?v=t4lnhQ7orK8
+ytsam -o "https://www.youtube.com/watch?v=t4lnhQ7orK8"
+ytsam -o "https://www.youtube.com/watch?v=I6lGTUi79tU"
+ytsam -o "https://www.youtube.com/watch?v=i0Mu-cz9I8s"
+ytsam -m 
+ytsam -o "https://www.youtube.com/watch?v=198aT2O0t_E"
+clear
+yarn start
+yarn start
+yarn start
+clear
+yarn start
+clear
+yarn start
+yarn start
+clear
+yarn start
+clear
+ac
+ls
+cd documents
+ls
+ls
+clear
+vi 20210917-234653.txt
+ls
+clear
+cd 
+clear
+ls
+clea
+clear
+cd repos
+ls
+git clone https://github.com/dirbs/dirbs-core.git\
+cd dirbs-core
+git clone https://github.com/dirbs/dirbs-core.git\
+cd dirbs-core
+clear
+ls -al ~/.ssh
+eval "$(ssh-agent -s)"
+ls
+ssh-add ~/.ssh/id_ed25519
+ssh-add ~/.ssh/id_rsa
+cat ~/.ssh/id_ed25519.pub
+ssh -T git@github.com
+git clone https://github.com/dirbs/dirbs-core.git\
+cd dirbs-core
+git config --global user.name "Your Name"\
+git config --global user.email "\
+git config --global user.name "Your Name"\
+git config --global user.email \
+\
+\
+
+git clone https://github.com/dirbs/dirbs-core.git\
+cd dirbs-corez
+clear
+ls
+clear
+git config --global user.name "perkinspprt-nvim"\
+git config --global user.email "perkinspprttrue@gmail.com"
+ls
+clear
+ssh -T git@github.com
+git clone https://github.com/dirbs/dirbs-core.git\
+cd dirbs-core
+clear
+source ~/.config/zsh/.zshrc
+ls
+clear
+ls
+clear
+git clone https://github.com/dirbs/dirbs-core.git\
+cd dirbs-core
+clear
+brew upgrade git
+git clone git@github.com:perkinspprt-nvim/DIRBS-Core.git
+ls
+cd DIRBS-CORE
+ls
+clear
+make dist
+pushd dist
+make -f docker/prd/Makefile
+clear
+ls
+cd docker
+ls
+cd prd
+ls
+nvim Makefile
+make -f docker/prd/Makefile
+cd ../..
+cd ..
+make -f docker/prd/Makefile
+cd dist
+make -f docker/prd/Makefile
+nvim 
+l
+clear
+l
+ls
+cd docker
+ls
+ls
+cd prd
+ls
+nvim
+ls
+nvim
+ls
+clear
+ls
+clear
+cd ..
+cd..
+cd..
+cd ..
+ce .
+cd ..
+make dist; pushd dist; make -f docker/prd/Makefile; popd
+nvim
+clear
+w
+\:w
+w
+c;ear
+c;ear
+clear
+make dist; pushd dist; make -f docker/prd/Makefile; popd\
+
+ls
+clear
+ls
+nvim
+make dist; pushd dist; make -f docker/prd/Makefile; popd\
+
+cd ..
+ls
+rm -rf DIRBS-CORE
+ls
+celar
+clear
+git clone git@github.com:a-wakeel/DIRBS-Core.git
+cd DIRBS-CORE
+ls
+clear
+docker compose
+docker compose -v
+docker compose --help
+docker compose --version
+brew install docker-compose
+sudo curl -L "https://github.com/docker/compose/releases/latest/download/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
+docker-compose --version
+make dist; pushd dist; make -f docker/prd/Makefile; popd\
+
+ls
+ls
+clear
+ls
+clear
+make -f docker/dev/Makefile
+mkdir ~/local_postgres
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+nvim
+cd code/venv/UCC
+ls
+py3 luhn,py
+py3 luhn.py 
+luhn/py 
+nvim 
+nvim 
+py3 luhn.py 
+490154203237519
+py3 luhn.py 
+py3 luhn.py 
+ls
+clear
+35020696066376
+ls
+clear
+brew 
+cd 
+clea
+clea
+clea
+clear
+if config
+ifconfig
+ls
+clear
+ls
+ls
+ckear
+clear
+ls
+celar
+clea
+clear
+ls
+clear
+ls
+clea
+clear
+ls
+clear
+cd code
+ls
+mkdir C++
+cd C++
+ls
+clear
+mkdir noob
+cd noob
+ls
+clear
+ls
+clear
+gcc
+clear
+c++
+g++
+ls
+clear
+touch hello.cpp
+nvim
+ls
+clear
+g++ hello.cpp -o run
+g++ hello.cpp -o run
+ls
+clear
+ls
+clear
+g++ hello.cpp -o run
+./run
+ls
+cl
+wl clear
+cear
+clea
+clear
+woohoo
+clear
+ls
+clear
+ls
+cleae
+clear
+g++ hello.cpp -o run
+clear
+la
+la
+cleae
+clwear
+clear
+g++ hello.cpp -o run
+./run
+woohohohoh
+ckear
+cl
+aclear
+ce A
+clear
+clear
+ls
+clear
+bat run
+clear
+ls
+clear
+g++ hello.cpp -o run
+./run
+clear
+ls
+clear
+ls
+clear
+g++ hello.cpp -o run
+./run
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+cpp
+clear
+cd ..
+cd //
+ls
+cd ~
+ls
+clear
+cd code/venv/UCC
+ls
+clear
+cd luhn.py
+nvim
+ls
+clear
+ls
+vi /Users/joseph/Documents/Device-Data/20210917-234653.txt
+nvim
+clear
+cd repos/DIRBS-CORE
+ls
+clear
+pls
+ls
+clear
+nvim
+ls
+clear
+docker ps
+psql --version\
+
+psql -h localhost -U postgres -d postgres\
+
+If you get an error stating that the role does not exist, you need to create the user.\
+\
+
+ls
+clear
+ls
+clear
+docker exec -it dirbs_db bash\
+
+lsc
+ls
+clear
+tmux
+clear
+ls
+clear
+ls
+clear
+ls
+clea
+clear
+docker exec -it dirbs_db bash\
+
+docker exec -it dirbs_db bash\
+
+su - postgres
+su - postgres\
+
+docker exec -it dirbs_db bash\
+
+docker exec -it dirbs_db bash\
+
+exit\
+docker restart dirbs_db\
+
+docker restart dirbs_db\
+
+docker exec -it dirbs_db bash\
+psql -U postgres\
+
+docker restart dirbs_db\
+
+docker debug
+ls
+clear
+cp /data/db/pg_hba.conf /tmp/pg_hba.conf\
+echo "local all all md5" >> /tmp/pg_hba.conf\
+mv /tmp/pg_hba.conf /data/db/pg_hba.conf\
+
+docker exec -it dirbs_db bash\
+psql -U postgres\
+
+docker stop dirbs_db\
+
+clear
+docker stop dirbs_db\
+
+docker stop dirbs_db\
+
+docker stop dirbs_db\
+
+docker stop dirbs_db\
+
+docker stop dirbs_db
+nano ~/local_postgres/data/pg_hba.conf\
+
+ls
+clear
+ls
+tmu
+tmux
+ls
+clear
+docker ps
+dd
+clear
+docker ps\
+
+docker stop 4cc092faf8b7
+docker ps
+clear
+docker ps
+nvim ~/local_postgres/data/pg_hba.conf
+clear
+docker start dirbs_db\
+
+docker exec -it dirbs_db bash\
+cat /data/db/pg_hba.conf\
+
+pg_ctl -D /data/db restart\
+
+cd ~/local_postgres
+pg_ctl -D /data/db restart\
+
+cd DIRBS-CORE
+pg_ctl -D /data/db restart\
+
+cd ~/repos/DIRBS-CORE
+pg_ctl -D /data/db restart\
+
+clear
+pg_ctl -D /data/db restart\
+
+docker exec -it dirbs_db bash\
+
+clear
+docker ps -a\
+
+docker debug dirbs_db
+clear
+docker ps -a\
+
+nvim
+ls
+clear
+docker stop 
+docker stop -a
+docker stop --help
+docker ps
+docker stop 959a16343423
+docker kill
+clear
+ls
+clear
+ls
+clear
+ls
+celar
+clear
+ls
+cleat
+clear
+nvim
+nvim
+cler
+tmux
+ls
+clear
+nvim
+ls
+cd DIRBS-CORE
+ls
+clear
+cd repos/DIRBS-core
+ls
+clewr
+clear
+nvim
+nnvim
+nvim 
+cd >.
+cd .
+cd ..
+clear
+ls
+celar
+cd .
+cd 
+clear
+cd pyscript
+ls
+clear
+touch block_reaper.py
+ls
+clear
+nvim
+ls
+clear
+tmux
+nvim
+nvim
+nvim
+nvim
+ls
+clear
+cd ..
+ls
+clear
+nvim pglog.txt
+nvim
+docker inspect 475cf373522942543ce75c1e884ce90e708ac62f26dfa0196011a6a404909d38 > inspect_output.txt\
+
+nvim inspect_output.txt
+cd ls
+clear
+cd repos/DIRBS-CORE
+ls
+clear
+nvim
+cd ~/local_postgres
+clear
+ls
+clear
+ls
+cd data
+ls
+ls
+nvim
+rm -rf pg_hba.conf
+ls
+clear
+cd..
+cd ..
+ls
+clear
+cd db
+ls
+s
+ls
+clear
+ls
+clear
+docker logs dirbs_db\
+
+rm -rf /Users/joseph/local_postgres/*\
+
+ls
+clear
+docker logs dirbs_db\
+
+docker stop dirbs_db\
+docker rm dirbs_db\
+
+rm -rf /Users/joseph/local_postgres/*\
+
+ls
+cd 
+clear
+ls
+clear
+crontab -e
+ps aux | grep <block__reaper.py>\
+
+ sudo restart
+sudo reboot
+[ls
+clear
+ls 
+clea
+clear
+mls
+clear
+tmux 
+ls
+clear
+ls
+clear
+cd repos/DIRBS-CORE
+ls
+clear
+nvim
+ls
+docker-compose -f docker/compose/devenv.yml run --rm --service-ports dev-shell\
+
+ls
+ls
+clear
+ls
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+'\
+\
+\
+\
+'
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+'\
+\
+\
+\
+'
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell
+docker volume ls
+cp postgres-data postgres-data.backup
+ld
+docker volume inspect db_data <-- will show you the mountpoint
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell
+ls
+clear
+reset
+docker-compose -f docker/compose/devenv-with-local-postgres.yml dev-shell
+docker-compose -f docker/compose/devenv-with-local-postgres.yml dev-shell
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run dev-shell
+docker kill -all
+docker kill --help
+docker stop
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run dev-shell
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run dev-shell
+clear
+git add .
+git commit -m "Postgres Fix."
+git push origin main
+ls
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+cd 
+ls
+clear
+cd repos
+ls
+ls
+cd DIRBS-CORE
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+docker docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports 
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+ls
+clear
+ls
+lsd -a
+lsd -la
+clear
+lsd
+docker-compose -f docker/compose/devenv.yml run --rm --service-ports dev-shell
+ls
+clear
+ls
+docker-compose -f docker/compose/devenv.yml run --rm --service-ports dev-shell\
+
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+ls
+clear
+clear
+sudo reboot
+/Volumes/SoundSource\ 5.6.3/Open\ Gatekeeper\ friendly ; exit;
+ls
+clear
+clear
+tmux
+sudo shutsown -h now
+sudo shutdown -h now
+tmux
+ls
+clear
+   sudo restart
+sudo reboot
+ls
+clear
+ls
+clear
+tmux
+ls
+clea
+ls
+clear
+tmux
+cd repos/DIRBS-Core
+ls
+clear
+ls
+clear
+nvim
+clear
+acls
+cler
+clear
+docker ps
+ls
+clear
+docker
+docker ps
+docker inspect eafd9b166c9a
+ls
+docker logs eafd9b166c9a
+ifconfig
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+docker
+docker ps
+clear
+clear
+docker exec -it eafd9b166c9a /bin/bash
+docker exec -it eafd9b166c9a /bin/bash
+clear
+docker ps
+docker ps 
+docker container inspect 88e6978ac6c0
+docker network ls
+docker network inspect 88e6978ac6c02e030ced011606a31eb2b58f6790c1127b6cac7be6347a3cb7f8
+docker network inspect 88e6978ac6c0
+docker network create dirbs_db_network
+docker network connect dirbs_db_network 88e6978ac6c02e030ced011606a31eb2b58f6790c1127b6cac7be6347a3cb7f8
+docker run -d --name dirbs_db --network dirbs_db_network -p 5433:5432 -e POSTGRES_USER=dirbs -e POSTGRES_PASSWORD=1234 -e POSTGRES88e6978ac6c02e030ced011606a31eb2b58f6790c1127b6cac7be6347a3cb7f8DB x
+clear
+ls
+clear
+nk
+nd
+n
+sns
+nsns
+ne
+ne
+no
+clear
+this i 
+clear
+clear
+ls
+ls
+sks
+lls
+ls
+sls
+ls
+ls
+lslslsls
+lsls
+lss
+ls
+ls
+ls
+lsls
+ls
+ls
+ls
+ls
+sls
+sls
+ls
+ls
+ls
+lsls
+lsls
+ls
+ls
+lsls
+lsls
+ls
+lssl
+lssl
+lsl
+sls
+lssl
+lssl
+lls
+ls
+lslslslslslslslsslsslsslslslslslslslslsssslslsslslslslslslslslslslssslssllsslsllsllslllslsllllsllllllllllllllllsssllsllsllsllslsl
+clear
+ssssslslslsls
+ssl
+ssk
+sslq
+ifcnfig
+ls
+clear
+ifconfig
+interesint
+clear
+ls
+clear
+lsd
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell
+~
+cd repos/DIRBS-Core
+ls
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+clear
+lsd
+clear
+cmatrix
+clear
+ls
+clear
+cd 
+clear
+cd documents
+ls
+clear
+ls
+lsd
+cd Device-Data
+ls
+vim DeviceDatabase-1.jsonl
+ls
+clear
+lsd
+clear
+ls
+clear
+cd
+ls
+clear
+pwd
+clear
+ls
+clear
+ls
+cd 
+ls
+clear
+ls
+clear
+cd 
+mkdir docker_run
+cd docker_run
+ls
+clear
+docker pull debian
+docker run -it debian
+ls
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+ls
+ls
+clear
+git status
+cear
+cd 
+clear
+cd repos/DIRBS-Core
+ls
+celar
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+ls
+clear
+lsd
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+clear
+docker stop
+docker stop all
+docker stop -all
+docker stop --a
+docker stop --h
+docker stop --help
+docker container stop --all
+clear
+ld
+ls
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+clear
+cd repos/DIRBS-CORE
+ls
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+ls
+clear
+ls
+clear
+git status
+clear
+docker
+clear
+docker-compose -f docker/compose/devenv.yml run --rm --service-ports dev-shell\
+
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+clear
+ls
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+clear
+docker-compose -f docker/compose/devenv.yml run --rm --service-ports dev-shell\
+
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+ls
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+zsh
+ls
+clear
+sl
+ls
+clear
+ls
+clear
+ls
+clear
+cd repos/dirbs-core
+clear
+ls
+clear
+nvim
+ls
+clear
+lsd
+clear
+ls
+clear
+git add .
+git commit -m "Got the Postgres Connection working. 'postgres:5432' for the host."
+git add .
+git push origin main
+clear
+ls
+clear
+l
+sclear
+slss
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clea
+clear
+ls
+git add
+git add .
+git commit -m "Hostname Container effect (Postgres:5433)"
+git status
+git add .
+git status
+clear
+docker-compose -f docker/compose/devenv.yml run --rm --service-ports dev-shell\
+
+clear
+ls
+clear
+ls
+nvim
+ls
+ls
+clear
+ls
+clear
+cd
+ls
+clear
+ls
+clear
+mgk
+clear
+mkdir rand
+cd rand
+ls
+clear
+touch womp.txt
+nvim 
+clear
+touch womp02.txt
+nvim 
+touch womp03.txt
+ls
+clear
+nvim 
+touch womp04.txt
+ls
+ls
+clear
+nvim
+nvim
+nvim
+clear
+ls
+clear
+ls
+cd 
+ls
+clear
+cd repos/DIRBS-CORE
+ls
+ls
+clear
+lsd
+clear
+nvim
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+ls
+clear
+nvim 
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+clear
+ls
+ls
+clear
+ls
+clear
+nvim
+nvim
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+docker
+clear
+ls
+cleae
+clear
+tmux ls
+tmux a 1
+clear
+tmux a
+clear
+tmux exit
+clear
+lsd
+clear
+lsp
+clear
+lsp
+lsd
+clea
+clear
+docker exec -it fd4c65b4a7bfc6ec1be7edec1d2cb40b36c32d2b723135e662459d2d2bf59d96 psql -U dirbs -p 1234
+docler
+docker
+docker exec -it fd4c65b4a7bfc6ec1be7edec1d2cb40b36c32d2b723135e662459d2d2bf59d96 psql -U postgres
+docker exec -it fd4c65b4a7bfc6ec1be7edec1d2cb40b36c32d2b723135e662459d2d2bf59d96 psql -U dirbs -p 1234
+ls
+clear
+ls
+docker exec fd4c65b4a7bfc6ec1be7edec1d2cb40b36c32d2b723135e662459d2d2bf59d96
+docker exec fd4c65b4a7bfc6ec1be7edec1d2cb40b36c32d2b723135e662459d2d2bf59d96 ls
+docker exec fd4c65b4a7bfc6ec1be7edec1d2cb40b36c32d2b723135e662459d2d2bf59d96psql
+docker exec fd4c65b4a7bfc6ec1be7edec1d2cb40b36c32d2b723135e662459d2d2bf59d96psql -d dirbs_db
+docker ps
+docker exec fd4c65b4a7bf psql -d dirbs_db
+docker exec fd4c65b4a7bf psql -d dirbs -U dirbs -P 1234
+docker exec fd4c65b4a7bf PGPASSWORD='1234' psql -d dirb_db -U dirbs
+docker exec fd4c65b4a7bf PGPASSWORD='1234' psql -h -d dirbs_db -U dirbs
+clear
+docker exec -it ~\
+âƒ½¯ docker exec fd4c65b4a7bf PGPASSWORD='1234' psql -h -d dirbs_db -U dirbs\
+OCI runtime exec failed: exec failed: unable to start container process: exec: "PGPASSWORD=1234": executable file not found in $PATH: unknownzz
+clear
+docker exec fd4c65b4a7bf sh
+clear
+dokcer exec -it fd4c65b4a7bf sh
+docker exec -it fd4c65b4a7bf sh
+clear
+ls
+clear
+ls
+dclear
+clear
+ls
+clear
+docker 
+clear
+docker ps
+docker exec fd4c65b4a7bf bash
+docker exec -it fd4c65b4a7bf sh
+clear
+ls
+clear
+lsd
+clear
+interesting.
+clear
+interesting
+clear
+ls
+clear
+ls
+clear
+cd 
+cd DIRB-CORe
+ls
+clear
+docker ps
+docker exec -it 71cd778d45fc sh
+ls
+clear
+docker ps
+docker exec -it 71cd778d45fc sh
+clear
+lsd
+clear
+which ip
+hostname -I
+ip a
+ifconfig
+clear
+curl http://localhost:5000/status\
+
+curl curl http://localhost:5000/status
+curl http://localhost:5000/
+docker logs <container_id>\
+
+docker ps
+dea4eeef4eaf
+docker
+docker logs dea4eeef4eaf
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+cd repos
+clear
+ls
+clear
+git clone git@github.com:perkinspprt-nvim/UCC-Tracker-Fullstack.git
+ls
+clear
+ls
+cd UCC-Tracker-Fullstack
+ls
+clear
+ls
+clear
+ls
+clear
+crontab -e
+ls
+clear
+sudo reboot
+clear
+clear
+ls
+ls docker/compose
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+ls
+clear
+ls
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+clear
+docker-compose -f docker/compose/devenv-with-local-postgres.yml run --rm --service-ports dev-shell\
+
+clear
+ls
+cd pyscript
+ls
+nvim
+nvim
+clear
+tmux
+tmux attac
+/Volumes/Native_Instruments_Kontakt_7.10.5_\[HCiSO\]/Open\ Gatekeeper\ friendly ; exit;
+touch ni-uninstall.sh
+nvim ni-uninstall.sh
+ls
+clear
+lsd
+clear
+sudo bash ni-uninstall.sh
+ls
+clear
+sudo bash ni-uninstall.sh
+reset
+clear
+cd repos/
+ls
+cd DeviceApp
+ls
+clear
+ls
+lcear
+clear
+createdb device_tracker
+python3 -m venv venv
+source venv/bin/activate
+ls
+clear
+pip3 install flask flask-sqlalchemy psycopg2-binary flask-cors
+pip2 install --upgrade pip
+pip3 install --upgrade pip
+clear
+ls
+clear
+rm -rf venv
+ls
+clear
+mkdir -p backend/app backend/migrations
+python3 -m venv backend/venv
+source backend/venv/bin/activate
+l
+ls
+clear
+pip install flask flask-sqlalchemy psycopg2-binary flask-cors flask-migrate python-dotenv
+pip freeze > backend/requirements.txt
+ls
+mkdir frontend
+ls
+rm -rf backend
+ls
+clear
+ls -al
+mkdir backend
+ls
+clear
+cd backend
+py3 -m venv venv
+source venv/bin/activate
+pip3 install flask flask-sqlalchemy pycopg2-binary flask-cors
+pip3 install flask flask-sqlalchemy psycopg2-binary flask-cors
+l
+ls
+clear
+cd 
+cd repos/DeviceApp
+ls
+clear
+npm start
+npm run
+ls
+cd frontend
+npmrun
+npm run
+react-scripts start
+ls
+npm react-scripts start
+npm run
+ls
+npm start
+clear
+createdb device_tracker
+ls
+clear
+zs
+zzsh
+clear
+psql
+clear
+brew services stop postgres@15
+brew services stop postgresql@15
+ls
+clear
+ls
+clear
+ls
+clear
+brew install postgresql
+brew services start postgres
+brew services start postgresql
+brew services restart postgresql
+zsh
+ls
+clear
+nvim
+ls
+clear
+cd
+clear
+ls
+clear
+cd ls
+clear
+ls
+clear
+q:q
+\:q
+q
+tmux tmux q
+tmux
+tmux exit
+ls
+clear
+ls
+clear
+nvim
+cd
+clear
+cd repos
+ls
+cd UCC-Tracker-Fullstack
+ls
+clear
+ls
+clear
+cd frontends
+ls
+ls
+clear
+nvim
+ls
+clear
+cd 
+cd repos
+ls
+rm -rf UCC-Tracker-Fullstack
+ls
+clear
+ls
+ls
+clea
+clear
+UCC_MobileTech
+ls
+clear
+ls
+cd UCC_MobileTech
+ls
+clear
+ls
+cd
+clear
+cd repos
+ls
+cd react-flask-app
+ls
+clear
+ls
+ls
+clear
+nvim ./config/zsh/
+ls
+clear
+cd 
+nvim ./config 
+nvim config/zsh//zshrc
+clear
+zsh
+ls
+clear
+ls
+clear
+cd api
+ls
+nvim
+cd
+clear
+cd ..
+cd 
+cd repos
+ls
+clear
+git clone git@github.com:perkinspprt-nvim/DeviceApp.git
+ls
+clear
+cd DeviceApp
+ls
+clear
+ls
+clear
+ls
+clear
+brew install postges
+brew services
+brew services inistall postgresql
+brew install postgresql
+brew upgrade postgresql
+ls
+clear
+brew services
+brew services start postgresql
+ls
+clear
+brew services stop
+brew services stop postgresqk
+brew services stop postgresql
+brew remove postgresql
+brew install postgresql
+brew services start postgresql
+brew remove postgresql
+brew services
+brew services start postgresql@15
+createdb device_database
+ls
+clear
+ls
+clear
+nvim
+ls
+ls -a
+ls -a*
+ls *
+ls * -la
+ls -la *
+cd DeviceApp
+ls
+clear
+npx
+clear
+npx create-react-app frontend
+ ls
+cd frontend
+ls
+npm install axios @material-ui/core
+npx install axios
+npm install axios
+nom ls
+clear
+clear
+ls
+clear
+npm
+npm help
+clear
+npm install axios @material-ui/core
+npm install @mui/material @emotion/react @emotion/styled
+npm audit fix --froce
+npm audit fix --force
+brew services
+ls
+clear
+cd ..
+rm -rf frontend
+npx create-react-app frontend
+npm install @mui/material @emotion/react @emotion/styled
+nvim
+nvim
+yarn start
+clear
+yarn start | flask run
+clear
+ls
+cd ..
+cd
+cd repos/DeviceApp
+ls
+clear
+cd frontend
+npm uninstall @mui/material @emotion/react @emotion/styled\
+
+npm install @mui/material @emotion/react @emotion/styled\
+
+/Volumes/Native_Instruments_Kontakt_7.10.5_\[HCiSO\]/Open\ Gatekeeper\ friendly ; exit;
+ls
+clear
+brew install alacritty
+clear
+brew intall KiTTY
+brew install KiTTY
+curl -L https://sw.kovidgoyal.net/kitty/installer.sh | sh /dev/stdin \\
+    installer=nightly
+ls
+clear
+clear
+ls
+clear
+kitty --config
+kitty -config
+kitty -h
+clear
+kitty -C
+kitty -c
+kitty -h
+clear
+ls
+clear
+# backup your config first\
+# mv ~/.config/kitty  ~/.config/kitty.bak\
+\
+git clone https://github.com/ttys3/my-kitty-config.git ~/.config/kitty
+mv ~/.config/kitty  ~/.config/kitty.bak
+# backup your config first\
+# mv ~/.config/kitty  ~/.config/kitty.bak\
+\
+git clone https://github.com/ttys3/my-kitty-config.git ~/.config/kitty
+ls
+clear
+icat
+kitten icat
+ls
+clear
+w
+q
+d
+cler
+ls
+clear
+nvim
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+this
+clear
+ls
+clear
+ls
+clear
+$ curl -o ~/.config/kitty/nord.conf https://raw.githubusercontent.com/connorholyday/nord-kitty/master/nord.conf
+curl -o ~/.config/kitty/nord.conf https://raw.githubusercontent.com/connorholyday/nord-kitty/master/nord.conf
+ls
+clear
+nvim
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+nvim
+clear
+ls
+clear
+ls
+clear
+nvim 
+cd .config/kitty
+nvim
+ls
+clear
+ls
+clear
+ls
+clear
+brew services
+ls
+clear
+ls
+clear
+ls
+clear
+psql 
+clear
+psql -U postgres
+ls
+clear
+ls
+clear
+intteresting
+clea
+clear
+ls
+clear
+c d
+cd 
+clear
+ls
+cd repos/DeviceApp
+ls
+clear
+ls
+clear
+clear
+ls
+slslslsls
+clear
+nvim
+cd
+clear
+ls
+clear
+ls
+clear
+cd .config
+nvim
+clear
+psql -U joseph
+psql -U joseph
+psql -d device_data
+psql joseph
+ls
+clea
+clear
+su
+clear
+psql- U joseph
+psql -U joseph
+clear
+ls
+clear
+curl -I http://localhost:5000/test
+curl -V http://localhost:5000/test
+curl -V http://localhost:5000/test
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+nvim ~/.config/kitty/kitty.config
+ls
+MIFI843310
+ping google.com
+clear
+curl -V http://localhost:5000
+iftop
+brew install iftop
+clear
+ls
+clear
+brew install iftop
+brew install iftop
+brew install iftop
+iftop
+iftop -h
+iftop    -G net6/mask6
+   -G net6/mask6
+iftop 
+clear
+iftop    -G net6/mask6
+clear
+ls
+clear
+curl http//localhost:5000/test
+curl http://localhost:5000/test
+curl http://localhost:5000/api/devices
+curl -X POST -H "Content-Type: application/json" -d '{"name":"New device","status":"Inactive"}' http://localhost:5000/api/devices
+curl http://localhost:5000/api/devices\
+
+psql device_tracker\
+
+clear
+curl http://localhost:5000
+curl http://localhost:5000/
+curl http://localhost:5000/api/devices
+curl http://localhost:5000/test
+clear
+curl http://localhost/5001/
+curl -V http://localhost:5001
+curl -V http://localhost:5001/
+curl http://localhost:5001
+clear
+curl http://localhost:5001/api/devices
+curl http://localhost:5001/test/
+curl http://localhost:5001/test/
+curl http://localhost:5001/test/
+curl http://localhost:5001/test/
+clear
+curl http://localhost:5001/test\
+
+curl http://localhost:5001/\
+
+curl http://localhost:5001/\
+
+curl -X POST -H "Content-Type: application/json" -d '{"name":"New Device","status":"Active"}' http://localhost:5001/api/devices\
+
+curl http://localhost:5001/api/devices\
+
+curl http://localhost:5001/test\
+
+curl http://localhost:5001/api/devices\
+
+clear
+q
+clear
+cd 
+clear
+ls
+celar
+clear
+ls
+clear
+yarn start
+clear
+sudo reboot -h now
+sudo reboot -h now
+Jesusislord
+sudo reboot -h now
+sudo reboot 
+ls
+clear
+cd .config
+ls
+clear
+ls
+nvim
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+nvim
+nvim
+ls
+clear
+ls
+clear
+ls
+clear
+nvim
+ls
+clear
+nvim
+s
+clear
+ls
+celar
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+clear
+q
+cd 
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+cd repos/DeviceApp
+ls
+clear
+clear
+ls
+clear
+ls
+clear
+cd frontend
+yarn start
+clear
+ls
+clear
+psql -U postgres
+psql postgres
+ls
+clea
+psql -d device_tracker
+clear
+psql \device_tracker
+clear
+pip install werkzeug
+w
+clear
+lsd
+clear
+cd repos/DeviceApp
+ls
+clear
+ls
+clear
+lsd
+clear
+l
+ls
+clear
+nvim
+ls
+clear
+s
+clear
+this is interesint
+clear
+nvim
+clear
+ls
+clear
+ls
+clear
+nvim
+ls
+clear
+1ls
+ls
+clear
+ls
+clear
+ls
+clear
+interesting
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+cd frontend
+ls
+clear
+yarn add @mui/material @emotion/react @emotion/styled
+ls
+clear
+clear
+ls
+clear
+interesting
+clear
+clear
+ls
+clear
+nvim
+nvim
+nvim
+clear
+pip
+clear
+python app.py
+ls
+clear
+python app.py
+python app.py
+clear
+python app.py
+clear
+clear
+localhost
+python app.py
+python app.py
+python app.py
+python app.py
+python app.py
+python app.py
+clear
+python app.py
+clear
+python app.py
+clear
+ls
+clear
+python app.py
+clear
+python app.py
+clear
+python app.py
+python app.py
+sudo lsof -i :5000
+]sudo pfctl -d 
+sudo pfctl -d 
+cat /etc/hosts\
+
+python app.py
+q
+clear
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] took 2s \
+âƒ½¯ \
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] \
+âƒ½¯ ]sudo pfctl -d \
+zsh: command not found: ]sudo\
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] \
+âƒ½¯ sudo pfctl -d \
+No ALTQ support in kernel\
+ALTQ related functions disabled\
+pfctl: pf not enabled\
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] \
+âƒ½¯ cat /etc/hosts\
+\
+##\
+# Host Database\
+#\
+# localhost is used to configure the loopback interface\
+# when the system is booting.  Do not change this entry.\
+##\
+127.0.0.1	localhost\
+255.255.255.255	broadcasthost\
+::1             localhost\
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] \
+âƒ½¯ python app.py     \
+ * Serving Flask app 'app'\
+ * Debug mode: on\
+Address already in use\
+Port 5000 is in use by another program. Either identify and stop that program, or start the server with a different port.\
+On macOS, try disabling the 'AirPlay Receiver' service from System Preferences -> General -> AirDrop & Handoff.\
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] \
+âƒ½¯ 
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] took 2s \
+âƒ½¯ \
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] \
+âƒ½¯ ]sudo pfctl -d \
+zsh: command not found: ]sudo\
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] \
+âƒ½¯ sudo pfctl -d \
+No ALTQ support in kernel\
+ALTQ related functions disabled\
+pfctl: pf not enabled\
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] \
+âƒ½¯ cat /etc/hosts\
+\
+##\
+# Host Database\
+#\
+# localhost is used to configure the loopback interface\
+# when the system is booting.  Do not change this entry.\
+##\
+127.0.0.1	localhost\
+255.255.255.255	broadcasthost\
+::1             localhost\
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] \
+âƒ½¯ python app.py     \
+ * Serving Flask app 'app'\
+ * Debug mode: on\
+Address already in use\
+Port 5000 is in use by another program. Either identify and stop that program, or start the server with a different port.\
+On macOS, try disabling the 'AirPlay Receiver' service from System Preferences -> General -> AirDrop & Handoff.\
+\
+DeviceApp/backend on ïƒ°ƒ¸ main [?] \
+âƒ½¯ 
+cleae
+python app.py
+pip install flask_login
+pip install weukzerg_security
+ls
+clear
+cd repos/DeviceApp
+ls
+clear
+cd backend
+ls
+clear
+py3 app.py
+py3 app.py
+pip3 install flask
+pip3 insta;; --upgrade pip
+pip3 install --upgrade pip
+py3 app.py
+pip3 install flask_sqlalchemy
+pip3 install flask_sqlalchemy
+py3 app.py
+pip3 install flask.py
+pip3 install flask_cors
+py3 app.py
+pip3 install psycopg2
+ls
+clear
+zsh
+ls
+clear
+lsc
+ls
+clear
+ls
+clear
+ls
+cd repos/lsd
+clear
+ls
+clear
+lsd 
+clear
+ls
+clear
+cd repos/DeviceApp
+ls
+clear
+ls
+clear
+cd backend
+pip install Flask
+clear
+cd ..
+ls
+clear
+ls
+clear
+lsof -i -P
+lsof -ti tcp:8080
+kill lsof -ti tcp:8080
+lsof -ti tcp:8080 | xargs kill
+sudo nano /etc/pf.conf
+clear
+lsof -i tcp:5000
+kill 27366
+kill 711
+kill 890
+ls
+clear
+clear
+lsop -t tcp:5000
+ls
+lsof -i tcp:5000
+kill 29027
+kill 29015 
+clear
+ls
+clear
+lsof -i tcp:5000
+lsof -i tcp:5001
+clear
+flask run --app
+flask run --help
+ls
+clear
+flask run -p 5001
+ls
+cd backend
+lsd
+clear
+clear
+ls
+clear
+ls
+clar
+cd flask-src
+cd flask_src
+ls
+clear
+ls
+clear
+ls
+ls
+clear
+clear
+ks
+ckear
+ls
+clear
+ks
+ls
+clear
+ls
+clear
+nvim 
+cd repos/DeviceApp
+ls
+clear
+nvim
+clear
+ls
+clear
+ls
+clear
+cd backend
+ls
+nvim
+ls
+clear
+cd flask_src
+;s
+clear
+ls
+clear
+flask run
+clear
+ls
+clear
+flask run
+c;ear
+clear
+flask run
+q
+clear
+clear
+ls
+clear
+flaks run
+flask run
+clear
+ls
+app.py
+clear
+nvim
+ls
+clear
+cd
+ls
+cd repos/DeviceApp
+ks
+clear
+ls
+clear
+rm -rf backend/src
+ls
+clear
+flask run
+cd flask_src
+;s
+ls
+clear
+cd backend
+ls
+clear
+cd flask_src
+ls
+clear
+flask run
+clea
+nvim
+flask run
+ls
+clear
+nvim
+flask run
+clear
+nvim
+flask run
+cler
+clear
+nvim
+flask run
+clear
+nvim
+nvim
+flask run
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+nvim 
+clear
+cd repos/DeviceApp
+ls
+clear
+nvim
+l
+ls
+clear
+nvim
+nvim
+ls
+clear
+cd ~/code
+ls
+clear
+cd venv
+ls
+clear
+ls
+clear
+venv
+clear
+ls
+clear
+mkdir flaskr
+ls
+clear
+cd flaskr
+ls
+clear
+python -m venv .venv
+ls
+ls
+clear
+ls
+ls -la
+clear
+../venv/bin/activate
+./venv/bin/activate
+ls
+ls -la
+ls .venv
+ls .venv/bin
+./venv/bin/activate
+./.venv/bin/activate
+ls
+clear
+python -m venv ./.venv
+.venv/bin/activate
+ls
+clear
+sudo ./venv/bin/activate
+ls
+nvim
+clear
+rm -rf .venv
+ls
+ls -la
+lsd
+lsd
+lsd - la
+ls
+clear
+ls
+clear
+lsd -la
+ls 
+clear
+ls
+clear
+python3 -m venv ./.venv/
+/venv/bin/activate
+ls
+clear
+ls
+ls -la
+./.venv/bin/activate
+. venv/bin/activate
+source venv/bin/activate
+source .venv/bin/activate
+.venv/bin/activate
+ls
+clear
+pip install Flask
+pip install --upgrade pip
+clear
+mkdir src
+ls
+clear
+mkdir tests
+ls
+clear
+ls
+cd src
+clear
+ls -la
+cd ..
+ls
+lsd -la
+clear
+cd src
+clear
+touch __init__.py
+ls
+clear
+nvim
+ls
+clear
+cd 
+cd 
+cd repos/DeviceApp
+ls
+clear
+cd backend
+ls
+celear
+clear
+cd src
+ls
+clear
+nvim
+ls
+clear
+ls
+q
+clear
+cd 
+cd repos/device_tracker
+cd repos/DeviceApp
+ls
+clear
+cd backend
+ls
+ls src
+rm -rf src
+;s
+ls
+clear
+ls
+clear
+cd flask_src
+ls
+clear
+ls
+clear
+ls
+export FLASK_RUN_PORT=5001
+flask run
+clea
+clear
+ls
+clear
+nvim
+ls
+clear
+ls
+nvim
+ls
+clear
+nvim
+nvim
+ls
+clear
+nvim
+brew upgrade
+clear
+ls
+clear
+psql -U postgres
+ls
+clear
+psql postgres
+psql postgres
+psql postgres
+clear
+cd repos/DeviceApp/backend/flask_src/
+ls
+clear
+ls
+clear
+pip install install psycorg2
+ls
+ls -l
+ls -la
+ls
+clear
+mv ./* ..
+ls
+ls
+ls -ls
+ls
+ls -ls
+ls -la
+cd
+cd Device/backend
+cd repos/DeviceApp/backend
+ls
+rm -rf flask_src
+ls
+clear
+ls
+pip install psycop2
+python -m pip install psycop2
+ls
+pip install psycopg2
+pip install --upgrade pip\
+
+pip install Flask_SQLAlchemy
+ls
+clear
+lsd
+clear
+lsd
+clear
+lsd
+ls
+clear
+nvim
+ls
+clear
+ls
+ls
+clear
+psql 
+psql postgres
+pip install Flask-Migrate
+ls
+clear
+ls
+clear
+cd
+ls
+clear
+vim
+ls
+clear
+curl --fsSL https://raw.githubusercontent.com/Nuzair46/Lyrized/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/Nuzair46/Lyrized/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/Nuzair46/Lyrixed/main/install.sh | sh
+spicetify update
+spicetify config custom_apps lyrixed
+spicetify apply
+cd .config
+ls
+cd spicetify
+ls
+cd CustomApps
+ls
+clear
+spicetify apply
+spicetify config custom_apps reddit\
+spicetify apply
+ls
+clea
+clear
+brew upgrade kitty
+ls
+clear
+brew uninstall kitty
+brew install kitty
+kitty
+kitty
+clear
+kitty start
+clear
+kitty
+Ã§
+ls
+clear
+ls
+clear
+export WLR_NO_HARDWARE_CURSORS=1\
+export WLR_RENDERER_ALLOW_SOFTWARE=1\
+
+ls
+clear
+clear
+kitty
+ckear
+clear
+nvim
+mv ~/.config/kitty/kitty.conf ~/.config/kitty/kitty.conf.bak\
+
+ls
+clear
+ls
+clear
+kitty +list-fonts
+nvim
+nvim
+ls
+clear
+nvim
+ls
+clear
+ls
+clear
+nvim
+clear
+ls
+clear
+cd repos/DeviceApp
+ls
+clear
+cd backend
+ls
+clear
+flask run 
+flask run 
+flask run 
+clear
+s
+ls
+clear
+nvim
+ls
+clear
+ls
+clear
+ls
+clear
+neofetch
+clear
+brew upgrade
+clear
+ls
+clear
+cd repos
+ls
+clear
+ls
+cd DeviceApp
+ls
+clear
+cleear
+clear
+clear
+lsslslsls
+clear
+ceae
+e
+a
+clear
+pip install flask_sqlalchemy
+ls
+clear
+ls
+clear
+cd backend
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+pip install flask_sqlalchemy
+ls
+clear
+clear
+l
+clear
+nvim
+ls
+clear
+pip install virtualenv
+pip install virtualenv
+ls
+clear
+python -m venv venv
+ls
+clear
+source venv/bin/activate
+ls
+clear
+pip list
+pip install --upgrade pip
+ls
+clear
+ls
+clear
+clea
+clea
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+cls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls ls
+ls ls
+ls -ls
+ls -lsa
+clear
+clear
+ls
+clear
+ls
+clear
+spicetify apply
+clear
+ls
+clea
+lsd -la
+clear
+spicetify apply
+ls
+clrar
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+nvim
+ls
+clear
+ls
+clear
+nvim 
+clear
+cd repos/DeviceApp
+ls
+clear
+nvim 
+clear
+spicetify update
+ls
+clear
+/Volumes/Installer/Aurora\ DSP\ DriveThru\ Cerbes\ WiN ; exit;
+/Volumes/Installer\ 1/MiniMeters\ v088\ WiN-OSX-LiNUX ; exit;
+ls
+clear
+ls
+clea
+clear
+ls
+clear
+clear
+'https://github.com/harbassan/spicetify-apps/releases?q=librar\
+'
+clear
+spicetify config custom_apps library
+spicetify config custom_apps ncs_visualizer-
+spicetify help
+spicetify -h 
+spicetify path
+spicetify path all
+ls
+clear
+l
+ls
+clear
+curl -fsSL https://raw.githubusercontent.com/Nuzair46/Lyrixed/main/install.sh | sh
+spicetify config custom_apps lyrixed-\
+spicetify apply
+spicetify config custom_apps lyrixed-\
+spicetify apply
+curl -fsSL https://raw.githubusercontent.com/Nuzair46/Lyrixed/main/install.sh | sh
+spicetify apply
+ls
+clear
+lk
+kj
+ls
+clear
+interesting 
+clear
+ls
+clear
+cd .config 
+ls
+clear
+cd spotui
+clear
+spotify
+clear
+ls
+clear
+clear
+cd spicetify
+ls
+clear
+cd CustomApps
+ls
+ls
+curl -fsSL https://raw.githubusercontent.com/Nuzair46/Lyrixed/main/install.sh | sh
+spicetify apply
+ls
+clear
+spicetify config custom_app lyrixed 
+spicetify apply
+ls
+clear
+ls
+clear
+spicetify apply
+spicetify config custom_apps library
+spicetify config custom_apps stats
+spicetify apply
+spicetify update
+spicetify apply
+ clear
+ls
+clear
+cd 
+clear
+lsd -la
+clear
+doom
+clear
+emacs
+ls
+clear
+mkdir org
+ls
+clear
+cd org
+ls
+clear
+emacs
+clear
+emacs
+clear
+ls
+clear
+org
+clear
+emacs
+ls
+clea
+doom sync
+emacs
+clear
+doom
+emcac
+emacs
+emacs
+Aclear
+clear
+ls
+clear
+ls
+clear
+lsd
+clear
+ls
+clear
+lsd 
+clear
+clear
+this 
+clear 
+ls
+clear
+ls
+clear
+ls
+clear
+emacs
+ls
+clear
+emacs
+rm -rf ~/.emacs.d
+nvim
+clear
+brew install --cask emacs\
+
+clear
+ls
+clear
+clear
+nvim 
+ls
+clear
+ls
+lsd
+clear
+spicetify config custom_apps
+spicetify config custom_apps ncs-visualizer-
+spicetify config custom_apps eternal_jukebox
+spicetify config custom_apps eternal_jukebox-
+spicetify config custom_apps reddit-
+spicetify apply
+spicetify apply
+spicetify config custom_apps stats-
+spcietify apply
+spicetify apply
+spicetify config custom_apps stats
+spicetify config custom_apps library
+spicetify apply
+spicetify apply
+ls
+celar
+clear
+clea
+clear
+nvim
+cd
+ls
+clear
+emacs
+clear
+emacs
+ls
+clear
+ls
+doom sync
+clear
+brew uninstall emcas
+brew uninstall emacs
+brew install cask emacs
+clear
+brew install --cask emacs
+brew uninstall emacs
+brew install --cask emacs
+brew uninstall --cask emacs
+clear
+ls
+clear
+lsd
+ clear
+lsd -la
+clear
+brew upgrade lua
+clear
+ls
+clear
+ls
+clear
+neofetch
+nvim
+clear
+cd repos
+ls
+help
+h
+dir
+exit
+clear
+ls
+clear
+ls
+clear
+nvim
+cld
+clear
+cd .config/nvim
+clear
+ls
+clear
+ls
+clear
+nvim
+ls
+clear
+nvim
+clear
+ls
+clear
+ls
+clear
+clear
+lsd
+clear
+neofetch
+clear
+ls
+clear
+ls
+clear
+lsd
+clear
+ls
+clear
+lsd
+clear
+nvim
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+cd code
+cd 
+cd code
+ls
+clear
+ls
+cd
+ls
+clear
+cd scripts
+ls
+lsd 
+cd pyscript
+ls
+clear
+mkdir scripts
+cd 
+mkdir scripts
+ls
+clear
+ls
+cd scripts
+ls
+clear
+mkdir EXCEL_EXTRACT
+ls
+clear
+cd EXCEL EXTRACT
+ls
+clear
+cd EXCEL_EXTRACT
+ls
+clear
+nvim
+ls
+clear
+py3 EXCELEX.py
+ls
+python
+clear
+ls
+clear
+clear
+ls
+clear
+clear
+ls
+clear
+ls
+clear
+pip install pandas
+pip install openpyxl
+ls
+clear
+clear
+ls
+clear
+cd scripts
+ls
+clear
+cd EXCEl_EXTRACT
+ls
+python ExcelEx.py
+ls
+clear
+nvim
+cd
+clear
+cd
+clea
+clear
+vim
+nvim
+ls
+clear
+cd nvim
+nvim
+cd 
+clear
+l
+ls
+clear
+cd repos/DeviceApp
+ls
+clear
+nvim
+nvim
+cd 
+cd scripts
+ls
+clear
+rm -rf EXCELEX.py
+ls
+clear
+mkdir EXCEL_RANDOM.py
+ls
+clea
+rm -rf EXCEL_RANDOM.py
+mkdir EXCEL_RANDOM
+ls
+clear
+cd EXCEL_RANDOM
+ls
+clear
+ls
+clear
+pip install pandas openpyxl
+ls
+clear
+touch ex_random.py
+ls
+clea
+nvim
+ls
+clear
+python ex_random.py
+nvim
+nvim
+python ex_random.py
+nvim
+python ex_random.py
+touch output.xlsx
+ls
+clear
+touch output.xlsx
+ls
+python ex_random.py
+ls
+clear
+nvim
+python ex_random.py
+ls
+clear
+rm -rf output.xlsx
+ls
+clear
+python ex_random.py
+ls
+bat output.xlsx
+clear
+ls
+clear
+nvim 
+python ex_random.py
+clear
+nvim
+python ex_random.py
+nvim
+ls
+clear
+python ex_random.py
+clear
+python ex_random.py
+clear
+nvim
+python ex_random.py
+python ex_random.py
+\:q
+nvim
+python ex_random.py
+nvim
+python ex_random.py
+nvim
+python ex_random.py
+python ex_random.py
+nivm
+nvim
+\:q
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+lsd
+clear
+a
+cearc
+clea
+clea
+clear
+neofetch
+ l
+ls
+cd
+clear
+mkdir
+cd code
+ls
+clea
+clear
+cd JAVA
+cd ..
+clear
+mkdir J
+mkdir JAVA_SEVEN
+ls
+clear 
+cd JAVA_SEVEN
+ls
+clear
+ls
+clear
+ls
+clear
+brew install jdk
+brew install oracle-jdk
+brew install oracle-jdk
+ls
+clea
+brew upgrade
+clear
+brew
+clea
+clear
+nvim
+nvim
+clear
+export FLASK_APP=app.py\
+
+clear
+clear
+brew install ncat
+clear
+lsd
+clear
+ls
+clear
+brew install luarocks
+clear
+ls
+clear
+neovim
+clear
+brew tap yakitrak/yakitrak
+brew install yakitrak/yakitrak/obsidian-cli
+leae
+clear
+ls
+clear
+cd Documents
+ls
+cd Joseph-OB
+ls
+clear
+obsidian-cli
+obsi 
+clear
+obsidian-cli open Homepage
+ls
+cd ..
+ls
+clear
+set 
+clear
+obsidian-cli set-default Joseph-OB
+ls
+clear
+obsidian-cli open Homepage.md
+clear
+ls
+clear
+ls
+clear
+nvim
+clear
+cd Joseph-OB
+ls
+clear
+nvim
+clear
+nvim
+ls
+clear
+cd v
+cd
+clear
+ls
+clear
+cd scripts
+ls
+cd EXCEL_EXTRACT
+ls
+clear
+ld
+ls
+clear
+python EXCELEX.py
+ls
+clear
+python EXCELEX.py
+clear
+python EXCELEX.py
+python EXCELEX.py
+python EXCELEX.py
+python EXCELEX.py
+python EXCELEX.py
+clear
+ls
+clear
+cd 
+clear
+ls
+clear
+cd repos/DeviceApp
+ls
+clear
+cd backend
+clear
+pip install psqlchemy
+pip install flasksqlchemy
+pip install flasksqlalchemy
+pip install -U Flask-SQLAlchemy
+clear
+ls
+bat venv
+clear
+ls venv
+ls venv/bin
+bat venv/bin/activate
+clear
+ls
+clear
+pip install -U Flask-SQLAlchemy
+pip install Flask-SQLAlchemy\
+
+ls
+clear
+ls
+clear
+cd ..
+clear
+ls
+rm rf backend
+clear
+rm rf ./backend
+rm - rf ./backed
+rm - rf ./backend
+rm -rf ./backend
+ls
+clear
+ls
+clear
+lsd
+clear
+ls
+clear
+cd backend
+lsc
+clear
+python3 -m venv .venv
+. ./venv/bin/activate
+ls
+ls
+ls -la
+. ./.venv/bin/activate
+ls
+clear
+pip install flask
+pip install --upgrade pip
+clear
+brew install watchdog
+pip install watchdog
+clear
+clear
+flask --app device_app run
+flask --app run
+flask run
+clear
+cd
+clear
+cd
+clear
+ls
+clear
+cd cpde
+cd code
+ls
+clear
+ls
+cd JAVA_SEVEN
+ls
+clear
+ls
+clear
+javac studentCard.java
+javac studentCard.java
+javac studentCard.java
+java studentCard
+ls
+clear
+s
+ls
+javac studentCard.java
+java studentCard
+javac studentCard.java
+java studentCard
+clear
+ls
+c
+learclea
+clear
+lsd
+clear
+Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. Here are the people who responded to the survey. 2;9u2;9u2;9u2;9u2;9u2;9u2;9u2;9u2;9u2;9u2;9u2;9u7;9u:u
+clear
+ls
+clear
+clear
+clear
+clear
+lsc
+lsd
+clear
+clear
+javac studentCard.java
+clear
+ls
+javac CalculationsV1.java
+java CalculationsV1
+ls
+clear
+ls
+clear
+ls
+clear
+lsd
+clear
+brew
+clear
+lsd
+clear
+touch 1.08_Calc.java
+clear
+cd repos/DeviceApp
+ls
+clear
+nvim
+clear
+ls
+lsd
+lsd -la
+clear
+ls
+clear
+lsd
+clear
+cd 
+clear
+ls
+clear
+ls
+clear
+cd repos/DeviceApp
+ls
+clear
+cd backend
+ls
+clear
+l
+ls
+clear
+flask run 
+flask run 
+flask run
+flask run
+export FLASK_APP=app.py\
+
+python app.py\
+
+python app.py\
+
+python app.py\
+
+lear
+clear
+export FLASK_RUN_PORT=5001
+ls
+clear
+clear
+python app.py
+ls
+clear
+cd ..
+ls
+clear
+cd backend
+ls
+clear
+python app.py
+ls
+clear
+flask run
+clear
+ls
+clear
+flask run
+flask run
+flask run
+clear
+flask run
+clear
+ls
+clear
+lsd
+clear
+ls
+clear
+cd code
+l
+ls
+cd venv
+ls
+lsd
+cd venv
+ls
+cd ..
+ls
+clear
+cd ..
+la
+ls
+clear
+cd scripts
+ls
+clear
+ls
+clea
+clear
+nvim
+python rename_music.py
+nvim
+python rename_music.py
+ls
+clear
+nvim
+python rename_music.py
+lsc
+clear
+clear
+clear
+nvim 
+ls
+clear
+nvim 
+clear
+cd repos/
+ls
+clear
+cd DeviceApp
+lsc
+ls
+ls
+ckear
+clear
+nvim 
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+clear
+ls
+cclear
+nclear
+clear
+cd repos/DevicesApp
+cd repos;
+ls
+cd DeviceApp
+ls
+celar
+ls
+clear
+nvim 
+ls
+clear
+cd code/JAVA_SEVEN
+cd 'assignment v1'
+ls
+clear
+ls
+javac AdmissionV1.java
+java AdmissionV1
+ls
+clear
+ls
+clear
+cd code/JAVA_SEVEN
+ls
+clear
+ls
+cd 'assignment v1'
+ls
+clea
+nvim
+clear
+als
+ls
+clear
+l
+ls
+clear
+nvim 
+q
+clear
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+nvim 
+ls
+clea
+clear
+ls
+clear
+cd code
+ls
+clear
+cd JAVA_SEVEN
+ls
+clear
+nvim
+ls
+clear
+cd
+cd cdoe
+cd code
+ls
+clear
+cd JAVA_SEVEN
+ls
+clea
+clear
+nvim
+ls
+clear
+mkdir Grades_01.12
+ls
+clear
+cd Grades_01.12
+ls
+clear
+ls
+clear
+touch Grades_01.12.java
+ls
+clear
+nvim
+brew services
+brew services stop all
+brew services all
+brew services stop --all
+ls
+clear
+lsd
+clear
+ls
+clear
+tmux-session save
+ lsd
+clear
+lsd -la
+clear
+ls
+dlcear
+nvim
+clear
+sudo reboot -h now
+sudo shutdown -h now
+ls
+clear
+ls
+clear
+ls
+clea
+clear
+nvim
+cd repos
+ls
+clear
+cd DeviceApp
+ls
+clea
+clear
+lsd
+clear
+nvim
+ls
+clear
+cd code/JAVA_SEVEN
+ls
+clear
+cd 
+cd
+celar
+c;ear
+clear
+cd code/JAVA_SEVEN
+ls
+clea
+clear
+nvim
+nvim
+ls
+clear
+cd repos
+ls
+clear
+cd DeviceApp
+ls
+clear
+nvim 
+ls
+clear
+lsd
+clear
+this is the password 
+clea
+ password
+clear
+clear
+ ls
+clear
+ks
+ls
+clear
+cd code
+ls
+cd JAVA_SEVEN
+ls
+clea
+clear
+ls
+clear
+nviim
+nvim
+nvim
+clear
+ls
+clear
+nvim
+nvim
+ls
+cd Mod01
+ls
+clear
+nvim
+\:q
+q
+clear
+ls
+clear
+cd code
+cd JAVA_SEVEN
+ls
+clear
+ls
+java Grades_01.12.java
+ls
+clear
+ls
+ls
+cd Grades_01.12
+;s
+ls
+java Grades_01.12.java
+java Grades_01.12.java
+java Grades_01.12.java
+java Grades_01.12.java
+java Grades_01.12.java
+java Grades_01.12.java
+java Grades_01.12.java
+java Grades.java
+java Grades.java
+java Grades.java
+ls
+clear
+java Grades.java
+java Grades.java
+clear
+java Grades.java
+java Grades.java
+java Grades.java
+ks
+clear
+java Grades.java
+java Grades.java
+clear
+java Grades.java
+clear
+java Grades.java
+java Grades.java
+java Grades.java
+ls
+clear
+source /Users/joseph/repos/UCC_MobileTech/.venv/bin/activate
+lsc
+clear
+ls
+clear
+ls
+clear
+nvim 
+clear
+cd code 
+cd JAVA_SEVEN
+ls 
+cd Mod01
+nvim
+nvim
+ls
+clear
+nvim
+clear
+ls
+clear
+ls
+clear
+ls
+ls
+clear
+nvim 
+ls
+clear
+cd cide
+cd code
+ls
+cd 
+cd repos
+ls
+clear
+cd DeviceApp
+ls
+clear
+nvim
+ls
+clear
+spicetify config custom_apps stats-\
+spicetify apply
+spicetify config custom_apps stats\
+spicetify apply
+sh <(curl -s https://raw.githubusercontent.com/harbassan/spicetify-apps/main/stats/install.sh)
+spicetify config custom_apps stats\
+spicetify apply
+spicetify config custom_apps stats\
+spicetify apply
+ls
+cle
+clear
+ ;cleaR
+clear
+clear
+clear
+clea
+clear
+clear
+celar
+clear
+ ls
+clear
+lsd
+clear
+nvim
+clear
+lear
+lear
+clear
+ls
+clear
+ls
+clear
+nvim
+clear
+brew upgrade Kitty
+clear
+brew upgrade bluebook
+clear
+ls
+cler
+ls
+clear
+nvim
+clear
+cd Prod 
+ls
+cd Saves
+ls
+ffmpeg -i Nice_beep_boop1.wav -acodec mp3 output.mp3
+lame Nice_beep_boop1.wav
+lame Nice_beep_boop.wav
+ls
+lame nice_beep_boop.2chan.002.wav
+clear
+ls
+clear
+cd
+clear
+ls
+clear
+ls
+clear
+lsd
+clear
+this is where it all begins
+clea
+clear
+clear
+ls
+clear
+ls
+celar
+clear
+ls
+clear
+ls
+clear
+ls
+ clear
+ls
+ clear
+neofetch
+lsd
+clear
+htop
+btoop
+btop
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+cd prod/saves
+ls
+lame I got the interface today.wav
+I got the interface today.wav2;9u2;9
+clear
+lame "I got the interface today.wav"
+clear
+ls
+clear
+ls
+clea
+clear
+java math_methods.java
+ls
+java math_methods.java
+;s
+ls
+clear
+java math_methods.java
+ls
+java Math_Methods.java
+javac Math_Methods.java
+ls
+javac Math_Methods.java
+javac Math_Methods.java
+ls
+javac Math_Methods.java
+export PATH=$PATH:/path/to/java/jdk/bin
+export PATH=$PATH:/path/to/java/jdk/bin
+clear
+java -version
+java --version
+javac --version
+ls
+clear
+export PATH=$PATH:/path/to/java/jdk/bin2;9
+clear
+cd code
+javac Math_Methods.java
+javac Math_Methods.java
+ls
+ls
+javac " Math_Methods.java)\
+"
+javac Math_Methods.java
+javac Math_Methods.java
+java Math_Methods
+ls
+clear
+javac Math_Methods.java
+java Math_Methods
+java Math_Methods
+clear
+ls
+celar
+ls
+clear
+ls
+cd prod/saves
+ls
+MAW#2_202410081918_kS.1chan.000.w
+clear
+lame MAW#2_202410081918_kS.1chan.000.wav
+ls
+clear
+cd
+clear
+cd
+cd code
+l
+ls
+clear
+cd JAVA
+ls
+clear
+ls
+cd ..
+ls
+clear 
+cd JAVA_SEVEN
+ls
+clear
+ls
+mkdir Mod02
+ls
+clear
+cd Mod02
+ls
+clear
+ls
+clear
+Math_class_methods.java
+ls
+clea
+clear
+nvim
+nvim
+ls
+clear
+cd
+ls
+clear
+cd code/JAVA_SEVEN/Mod02
+ls
+clear
+clea
+clearls
+clear
+ls
+clear
+ls
+clear
+this is where code goes to die
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+lsd
+clear
+nvim
+clear
+cd code/JAVA_SEVEN
+ls
+clear
+lsd
+clear
+ls
+clear
+cd Mod02
+ls
+clear
+lsd
+ls
+nvim
+ls
+clear
+cd 
+cd prod/saves
+ls
+lame MAW#3_Space_ping.2chan.000.wav MAW#3-Space_calls.mp3
+ls
+clear
+ls
+cealr
+cd
+clear
+ls
+clear
+cd 
+clear
+cd
+clear
+source /Users/joseph/repos/UCC_MobileTech/.venv/bin/activate
+clear
+ls
+clear
+ls
+javac MakeMethodCalls.java
+javac MakeMethodCalls.java
+javac MakeMethodCalls.java
+clear
+javac MakeMethodCalls.java
+java MakeMethodCalls
+ls
+clear
+lesss goooo
+ls
+clear
+javac MakeMethodCalls.java
+javac MakeMethodCalls.java
+java MakeMethodCalls.java
+ls
+clear
+javac MakeMethodCalls.java
+java MakeMethodCalls.java
+ls
+cd Onlinepurchase
+ls
+javac BuyMovieTickets.java
+javac BuyMovieTickets.java
+javac BuyMovieTickets.java
+java BuyMovieTickets.java
+ls
+clear
+cd
+clear
+cd code
+ls
+cd JAVA_SEVEN
+ls
+cd Mod02
+ls
+cd OnlinePurchase
+ls
+javac BuyMovieTickets.java
+javac BuyMovieTickets.java
+ls
+clear
+lsd
+cls
+clear
+nvim
+ls
+clear
+cd code/Java_seven
+ls
+celar
+cd Mod02
+;s
+c;ear
+ls
+clear
+nvim
+ls
+clear
+cd 
+clear
+lsd
+clear
+cd code/JAVA_seven/Mod02
+ls
+clear
+mkdir OnlinePurchase
+ls
+celar
+cd OnlinePurchase
+ls
+clear
+cd 
+clear
+cd code/JAVA_seven/Mod02
+cd OnlinePurchase
+ls
+clear
+nvim
+nvim
+cd
+clear
+cd code/JAVA_Seven
+ls
+celar
+cd Mod02
+ls
+clear
+cd OnlinePurchase
+ls
+clear
+ls
+javac BuyMovieTickets.java
+javac BuyMovieTickets.java
+javac BuyMovieTickets.java
+java BuyMovieTickets
+cd
+clear
+cd code/Java_seven
+ls
+clear
+ls
+clear
+cd Mod03
+ls
+clear
+lsd
+clear
+ls
+clear
+ls
+clear
+cd 
+clear
+lsd
+clear
+c d
+cdl 
+cd
+clearlsd
+cls
+clear
+ls
+clear
+cd Prod
+ls
+lsd
+cd "REAPER Media"
+ls
+clear
+;sd
+lsd
+cd "Endorphine Palooza"
+ls
+clear
+touch README.md
+ls
+clear
+nvim
+ls
+clear
+s
+ls
+celar
+ls
+celar
+ls
+clear
+lsd
+clear
+ls
+clar
+nvim
+lsd
+clear
+cd code/JAVA_SEVEN
+ls
+clear
+cd Modo2
+cd Mod02
+ls
+cd Onlinepurchase
+ls
+clear
+nvim
+ls
+cd ..
+cd ..
+ls
+mkdir Mod03
+ls
+clear
+cd Mod03
+ls
+celar
+clear
+ls
+clear
+ld
+clear
+lsd
+nvim
+lsclear
+lsd
+clear
+ls
+clear
+lsd
+clear
+clear
+cd
+clear
+ls
+celar
+clear
+rhs
+clear
+ls
+clear
+nvim
+ls
+clear
+ls
+clear
+ls
+clear
+cd repos
+ls
+cd DeviceApp
+ls
+clea
+clear
+lsd
+cd
+ls
+clear
+ls
+clear
+l
+ls
+celar
+clear
+flask
+tldr flask
+lsd
+cd backend
+ls
+ls
+ls
+flask run 
+clear
+flask run
+clear
+ls
+clea
+pip show flask
+pip upgrade
+pip
+pip update
+pip --h
+clear
+ls
+ls
+clear
+flask run
+cd backend
+flask run
+clea
+clear
+lsof -i 5000
+lsof -i :5000
+ls
+clear
+flask run
+python app.py
+cd backend
+python app.py
+clear
+npm
+clear
+node -v
+brew upgrade node
+node
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+this is where noobs are seperated from the pros. Only the ones willing to do the work will get ahead in life, 
+clear
+ls
+clear
+clear
+ls
+clear
+lsd
+clear
+ls
+dclear
+lsd
+clear
+cd code/JAVA_Seven
+ls
+celar 
+cd Mod03
+ls
+clear
+nvim
+nvim
+clear
+cd
+cd repos/DeviceApp
+ls
+clear
+nvim
+nvim
+nvim
+cd code
+ls
+cd 
+cd code
+ls
+clear
+ls
+mkdir JS
+ls
+clear
+cd JS
+ls
+clear
+mkdir test-react-bootstrap
+ls
+cd test-react-bootstrap
+ls
+clear
+ls
+clear
+npx create-react-app my-app
+npm audit fix --force
+ls
+clear
+cd my-app
+ls
+clear
+npm start
+clear
+exa
+clear
+lsd
+lsd
+lsd
+clear
+cd 
+ls
+lsd
+clear
+lsds
+clear
+lsd
+clear
+nvim
+cd
+clear
+lsd
+clear
+cd config
+ls
+cd
+l
+clear
+config
+cd .config
+ls
+nvim
+lsclear
+lsd
+clear
+ls
+zsh
+clear
+ls
+clear
+lsd
+clear
+lsd
+clear
+clear
+cd 
+clear
+cd .config
+ls
+cd zsh
+nvim
+ls
+clear
+ls
+clear
+lsd
+clear
+lsd
+clear
+ ls
+clear
+ls
+clear
+clear
+ls
+lsd
+clear
+nvim
+ls
+lss
+ls
+ls
+lsd
+1clear
+lsd
+ls
+clear
+ls
+javac TDEE.java
+javac TDEE.java
+javac TDEE.java
+javac TDEE.java
+javac TDEE.java
+javac TDEE.java
+javac TDEE.java
+javac TDEE.java
+clear
+javac TDEE.java
+javac TDEE.java
+javac TDEE.java
+java TDEE.class
+java TDEE
+\:w
+clear
+ls
+javac TDEE.java
+java TDEE
+javac TDEE.java
+java TDEE
+ls
+clear
+cd
+ls
+celar
+clear
+ls
+clear
+cd repos/DeviceApp
+ls
+clear
+ls
+clear
+lsd
+nvim 
+btop
+ls
+clear
+lsd
+clear
+clear
+ls
+clear
+lsd
+clear
+ls
+clea
+ls
+lsd
+exa
+ls
+brew upgrade exa
+exa
+brew uninstall exa
+beew install exa
+brew install exa
+exa
+exa
+clear
+lsd
+lsd
+ls
+clear
+ls
+clear
+l
+ls
+clear
+brew install lsd
+lsd
+clear
+clear
+ls
+clear
+cd backend
+ls
+clear
+flask run
+clear
+ls
+clear
+npx create-react-app my-device-app
+npm install -g npm@10.9.0
+sudo chown -R 501:20 "/Users/joseph/.npm"
+npm install -g npm@10.9.0
+node
+node update
+brew uninstall node
+brew install node
+ls
+brew install npm
+npm stop
+clear
+s
+clear
+ls
+clear
+ls
+clea
+clear
+ls
+clear
+interesting
+clear
+ls
+clear
+cd 
+cd code/JS
+ls
+cd test-react-bootstrap
+ls
+cear
+cd my-app
+ls
+clear
+ls
+clear
+npm start
+ls
+celar
+clear
+ls
+clear
+ls
+clear
+nvim
+clear
+lsd
+clear
+ls
+clear
+ls
+cd 
+cd code
+ls
+cd JS
+ls
+cd test-react-bootstrap
+ls
+cd my-app
+clear
+ls
+clear
+ls
+ls
+clear
+ls
+clear
+nvim
+ls
+clear
+ls
+lsd
+lcear
+zsg
+zsh
+lsd
+clear
+ls
+clear
+ls
+clear
+cd prod
+cd saves
+lsd
+lame happy_DnB.001.wav
+clear
+cd ../code/JAVA_SEVEN
+ls
+clear
+cd 
+cd code
+ls
+cd JAVA_SEVEN
+ls
+clear
+mkdir Mod04
+ls
+clear
+cd Mod04
+ls
+clear
+touch HeadsorTailsV1.java
+ls
+clear
+nvim
+cd prod
+ls
+cd Saves
+ls
+ls
+lsd
+MAW#5_The Abyssal Organist.000.w
+lame MAW#5_The Abyssal Organist.000.wav MAW#5 "Abyssal Organist"
+lame "MAW#5_The Abyssal Organist.000.wav"
+clear
+ls
+clear
+cd 
+clear
+lsd
+celar
+clear
+cd code
+ls
+celar
+cd JAVA_SEVEN
+ls
+clear
+cd Mod04
+ls
+ls
+clear
+lsd
+clear
+ls
+clear
+ls
+clear
+clear
+jgp[]\\
+
+clear
+ffmpeg
+clear
+lsd
+clear
+clear
+lsd
+clear
+ls
+celar
+clear
+this 
+clear
+ ls 
+  ls
+clear
+cleqr
+clear
+/Volumes/Installer/Auburn\ Sounds\ Panagement\ 2\ WiN-OSX-LiN ; exit;
+ls
+clear
+cd 
+cd Documents
+ls
+find /path/to/your/directory -type f -name '*.flac' -exec ffmpeg -i {} -c:a pcm_s24le {}.wav 2;9u
+find "/~/Documents/MeldaProduction IR/" -type f -name '*.flac' -exec ffmpeg -i {} -c:a pcm_s24le {}.wav \;
+find "~/Documents/MeldaProduction IR/" -type f -name '*.flac' -exec ffmpeg -i {} -c:a pcm_s24le {}.wav \;
+cd MeldaProduction
+cd "MeldaProduction IR"
+find ./ -type f -name '*.flac' -exec ffmpeg -i {} -c:a pcm_s24le {}.wav \;
+clear
+cd
+ls
+clear
+dir
+ssh
+clear
+ls
+clear
+cd 
+clear
+cd zsh
+cd .config/
+ls
+cd zsh
+ls
+clear
+ls
+ls
+ls
+lsd -a
+nvim
+nvim
+ls
+clear
+this is where i die
+clear
+i am going to jump off a cliff
+ls
+ clear
+lsd
+clear
+lsd -la
+lsd -la
+lsd -la 
+clear
+find "~/Documents/MeldaProduction IR/" -type f -name '*.flac' -exec ffmpeg -i {} -c:a
+clear
+'info "Immortal Onion - Triggers [UKM 079].wav"\
+'
+info "Immortal Onion - Triggers [UKM 079].wav"
+ls
+clear
+info "Immortal Onion - Triggers [UKM 079].wav"
+ls
+clear
+ls
+info "Immortal Onion - Triggers [UKM 079].wav"
+zsh
+clear
+info Immortal Onion - Triggers [UKM 07
+info "Immortal Onion - Triggers [UKM 079].wav"
+clear
+zsh
+clear
+ytsam -o https://www.youtube.com/watch?v=lgKQmFR-xqk&pp=ygUXdHJpZ2dlcnMgaW1tb3J0YWwgb25pb24%3D -f wav -d ./AB_ref
+ytsam --url 'https://www.youtube.com/watch?v=lgKQmFR-xqk&pp=ygUXdHJpZ2dlcnMgaW1tb3J0YWwgb25pb24%3D' --directory ./AB_ref
+clear
+lsd
+clear
+ls
+clear
+cd AB_ref
+ls
+clear
+ls
+ls
+clar
+clear
+stat
+clear
+stat "Immortal Onion - Triggers [UKM 079].wav"
+zsh
+clear
+ls
+clear
+lsd
+clear
+ls
+clear
+ls
+clear
+cd prod
+ls
+clear
+ls
+mkdir AB_ref
+ls
+clear
+l
+ls
+ls
+clear
+lsd
+clear
+ls
+clear
+lsd
+ytsam -o \
+2;9u2;9u2;9
+clear
+ytsam 'https://www.youtube.com/watch?v=lgKQmFR-xqk&pp=ygUXdHJpZ2dlcnMgaW1tb3J0YWwgb25pb24%3D
+clear
+ytsam -o 'https://www.youtube.com/watch?v=lgKQmFR-xqk&pp=ygUXdHJpZ2dlcnMgaW1tb3J0YWwgb25pb24%3D' -f wav -d ./AB_ref
+zsh
+ls
+clear
+cd 
+cd downloads
+lame "/Users/joseph/Downloads/Slam poem worth.m4a"
+lame /Users/joseph/Downloads/Slam poem worth.m4a
+ls
+clear
+lame 
+lame /Users/joseph/Downloads/Slam poem worth.m4a
+lame "/Users/joseph/Downloads/Slam poem worth.m4a"
+ffmpeg "/Users/joseph/Downloads/Slam poem worth.m4a" output.wav
+ls
+/Users/joseph/Downloads/Slam poem worth.m4a
+lsd "/Users/joseph/Downloads/Slam poem worth.m4a"
+ffmpeg -i "/Users/joseph/Downloads/Slam poem worth.m4a"
+clear
+ffmpeg -i "/Users/joseph/Downloads/Slam poem worth.m4a" slam_out.wav
+clear
+ls
+clear
+cd
+clea
+clear
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+nvim
+cd code
+ls
+cd JAVA_SEVEN
+ls
+clear
+mkdir Mod05
+ls
+clear
+cd Mod05
+ls
+clear
+nvim 
+ls
+clear
+ls
+clear
+cd ..
+ls
+cd Mod04
+ls
+clear
+cd ..
+l
+ls
+clear
+cd Mod05
+ls
+clear
+ls
+clear
+nvim
+ls
+clear
+ls
+clear
+ls
+clear
+cd code/JAVA_seven
+ls
+clear
+cd Mod04
+ls
+celar
+clear
+ls
+nvim
+ls
+clear
+clear
+ls
+clear
+brew tap nikitabobko/homebrew-tap
+brew install --cask aerospace
+ls
+ce
+defaults write -g NSWindowShouldDragOnGesture -bool true
+clear
+ls
+celar
+ls
+clear
+cd .config
+ls
+cd aerospace
+ls
+ls
+nvim
+\
+\
+ls
+clear
+interesting
+clear
+cd .config
+ls
+mkdir aerospace
+ls
+cd aerospace
+ls
+celar
+clear
+touch aerospace.toml
+ls
+celar
+clear
+nvim
+brew uninstall aerospace
+brew uninstall aerospace
+clear
+ls
+clar
+clear
+brew install coldturkey
+brew install --cask cold-turkey-blocker
+python3 ColdTurkeyBlockerPro-Activator-Mac.py
+python3 ColdTurkeyBlockerPro-Activator-Mac.py\
+
+ls
+cd scripts
+ls
+cear
+mkdir ColdTurkey
+nvim
+cd ColdTurkey
+ls
+python CTActivator.py
+python CTActivator.py
+python CTActivator.py
+ls
+clear
+brew uninstall --cask cold-turkey
+brew uninstall coldturkey
+ls
+brew install coldturkey
+brew uninstall --cask cold-turkey-blocker
+clear
+clear
+cd 
+clear
+cd code
+cd JAVA_SEVEN
+ls
+cd Mod04
+ls
+celar
+nvim
+/Volumes/Installer/MiniMeters\ v088\ WiN-OSX-LiNUX ; exit;
+theme
+clear
+ls
+clear
+this is where we go to die
+clear
+ls
+clear
+cd repos
+ls
+Dirbs-CORE
+cd Dirbs-core
+ls
+clear
+nvim
+clear
+	cd 
+clear
+cd code
+ls
+clear
+cd JAVA_seven
+ls
+celar 
+cd Mod04
+ls
+clear
+lsd
+clear
+ls
+clear
+clear
+ls
+celar
+cd 04.03_A-file
+ls
+clear
+ls
+javac family.java
+ls
+clear
+javac family.java
+javac family.java
+javac family.java
+javac family.java
+javac family.java
+clear
+javac family.java
+ls
+clear
+nvim
+lsclear
+ls
+clear
+javac family.java
+javac family.java
+java family.class
+java family
+clear
+javac family.java
+java family
+clear
+interesting
+clear
+neofetch
+clear
+ls
+celar
+clear
+ls
+clear
+ls
+clear
+nviim 
+cd nvim
+ls
+clear
+cd code
+ls
+celar
+cd JAVA_SEVEN
+ls
+cd Mod05
+ls
+clear
+lsd
+clear
+nvim
+cd ..
+nvim
+ls
+clear
+lsd
+clear
+clear
+brew install lilypond
+clear
+brew install --cask lilypond
+clear
+cd prod/saves
+ls
+clear
+lsd
+lame 'MAW#8 End Screen.001.wav' 'MAW#8 End Screen.mp3'
+clea
+c;ear
+xclear
+clear
+cd
+ls
+clear
+ls
+clear
+lsd
+clear
+	ls
+clear
+cd code
+cd JAVA_SEVEN
+ls
+clear
+cd mod04
+ls
+cd 04.03_A-file	
+ls
+javac family.java
+javac family.java
+ls
+clear
+ ls
+clear
+javac family.java
+javac family.java
+javac family.java
+java family
+javac family.java
+javac family.java
+java family
+javac family.java
+java family
+javac family.java
+java family
+javac family.java
+java family
+lear
+clear
+nvim
+ls
+clear
+cd code
+cd JAVA_SEVEN
+ls
+cd Mod04
+ls
+clear
+ls
+cd 04.03_A-File
+ls
+clear
+lsd
+clear
+nvim
+clear
+cd code/JAVA_SEVEN/Mod05/Book
+ls
+clear
+javac BookTestV3.java
+ls
+javac BookTestV3.java
+s
+ls
+javac BookTestV3.java
+javac BookTestV3.java
+java BookV3.java
+java BookTestV3.java
+clear
+clear
+clear
+clear
+clear
+clrear
+clearclearlcealrclearlcearclearclearclearlccleacrclearclearlcearcleacrclearcleacr
+lrearclear
+clear
+clear
+clear
+?
+?clear
+clear
+clear
+clear
+ls
+clear
+ls
+clea
+clear
+cd code
+ls
+clear
+cd JAVA_SEVEN
+ls
+clear
+cd Mod04
+ls
+clear
+mkdir password
+cd passworkd
+cd password
+ls
+clear
+nvim
+clear
+cd ..
+clear
+cd ..
+cd Mod05
+ls
+mkdir Book
+ls
+cd Book
+ls
+clear
+nvim
+ls
+clear
+television
+clear
+tv
+clear
+tv Files
+tv
+tv help
+tv list-channerls
+tv list-channels
+tv files
+ls
+clear
+ls
+clear
+ls
+clear
+brew install television
+brew install --cask legcord
+clear
+clear
+ls
+clear
+cd download
+cd downloads
+ls
+clear
+lame
+lame "/Users/joseph/Downloads/Field recordings 1.m4a" 
+ffmpeg
+clear
+ffmpeg help
+ffmpeg -h
+clear
+tldr ffmpeg
+ffmpeg -i "/Users/joseph/Downloads/Field recordings 1.m4a" ~/Prod/render/output1.wav
+clear
+cd 
+cd prod
+ls
+cd render
+ls
+lame Rain-ambiance.wav 
+clear
+cd prod
+ls
+clear
+ls
+clear
+ls
+cd saves
+ls
+lame "New-found fortune (Neuer Schatz)202412201117_wC.000.wav" "New-found fortune (Neuer Schatz).mp3"
+ls
+clear
+cd Movies
+ls
+lsd
+ffmpeg -i input.mkv -c copy output.mp4\
+
+ffmpeg -i '2024-12-20 16-33-00.mkv' -c copy neuer_schatz.mp4
+ffmpeg -i '2024-12-20 16-33-00.mkv' -c copy neuer_schatz.mp4\
+
+clear
+yt-dlp -f 'best[height<=720]' -o "/path/to/your/directory/%(title)s.%(ext)s" <URL>\
+
+yt-dlp -f 'best[height<=720]' -o "/path/to/your/directory/%(title)s.%(ext)s" <URL>\
+
+yt-dlp -f 'best[height<=720]' -o yt-dlp -f 'best[height<=720]' -o "/path/to/your/directory/%(title)s.%(ext)s" <URL>\
+2;9
+yt-dlp -f 'best[height<=720]' -o 
+yt-dlp -f 'best[height<=720]' -o "/Users/joseph/Drum videos" 'https://www.youtube.com/watch?v=wAKFUyOIYaY&pp=ygUXbWVzaHVnZ2FoIHBoYW50b21zIGRydW0%3D'
+yt-dlp -o "/Users/joseph/Drum videos" yt-dlp -f 'best[height<=720]' -o "/Users/joseph/Drum videos"
+yt-dlp -o "/Users/joseph/Drum videos" 'https://www.youtube.com/watch?v=wAKFUyOIYaY&pp=ygUXbWVzaHVnZ2FoIHBoYW50b21zIGRydW0%3D'
+  clear
+ls
+clea
+cd 
+clear
+clear
+cd code
+ls
+cd JAVA_SEVEN
+ls
+cd Mod05
+ls
+clear
+nvim
+ls
+clear
+pygame
+clear
+pip 
+clear
+lsd
+clear
+cd 
+cd repos
+ls
+clear
+lsd
+cd DeviceApp
+ls
+clear
+lsd
+clear
+clear
+lsd
+nvim
+cd
+clear
+cd code
+cd python
+clear
+ls
+cd vdnv
+cd venv
+ls
+lsd
+cd Intermediate
+ls
+clear
+nvim
+clear
+cd 
+clear
+cd cd
+clear
+cd
+cd code
+ls
+mkdir rand_projects
+ls
+clear
+cd rand_project
+ls
+cd rand_projects
+ls
+clear
+ls
+clear
+ls
+nvim 
+mkdir static-page01
+lsd
+cd static-page01
+ls
+clear
+lsd
+clear
+nvim
+l
+ls
+clear
+nvim
+clear
+lsclar
+clear
+ls
+clear
+cd 
+cd code/JAVA_SEVEN
+ls
+celar
+cd Mod05
+ls
+clear
+ls
+cd ..
+mkdir Mod06
+ls
+clear
+cd Mod06
+ls
+celar
+clear
+clear
+ls
+clear
+cd
+clear
+ls
+cd repos
+ls
+xlear
+nvim
+/Volumes/Installer/MiniMeters\ v088\ WiN-OSX-LiNUX ; exit;
+/Volumes/Installer/Ableton\ Live\ 121\ Suite\ WiN-MAC ; exit;
+/Volumes/Installer\ 2/Tone\ Factor\ ORANG\ V30\ 412\ \ XR\ IR\ PACK ; exit;
+/Volumes/Installer\ 3/Synapse\ Audio\ The\ Legend\ HZ\ WiN ; exit;
+/Volumes/Installer\ 4/Madrona\ Labs\ Sumu\ WiN-MAC ; exit;
+clear
+lear
+clear
+cd 
+clear
+brew install nightlight
+clear
+cd 
+cd code
+ls
+cd JAVA_SEVEN
+ls
+clear
+ls
+cd Mod06
+clear
+ls
+clear
+ls
+lsd
+cd 06_04_Student_Array
+ls
+javac StudentArrayTester.java
+javac StudentArrayTester.java
+java StudentArrayTester
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+ls
+clear
+cd code
+ls
+cd JAVA_seven
+ls
+clear
+cd Mod06
+ls
+celar
+ksd
+lsd
+clear
+ls
+clear
+nvim
+ynvim
+lsd
+clear
+nvim
+clear
+ls
+clear
+lsd
+clear
+nivim
+clear
+cd code
+ls
+cd JAVA_SEVEN
+ls
+clear
+ls
+clear
+cd Mod06
+ls
+mkdir 06_05_Magpie
+ls
+clear
+nvim
+clear
+cd ..
+mkdir Mod07
+ls
+clear
+cd Mod07
+ls
+clear
+ls
+clear
+ls
+nvim 
+ls
+clear
+ls
+clear
+/Volumes/Installer/ML\ Sound\ Lab\ Lynch\ 50\ Reflex\ IR\ Pack\ WAV ; exit;
+ls
+clear
+lsd
+clear
+clear
+ls
+clear
+ls
+clear
+clear
+cd code
+ls
+clear
+ls
+cd JAVA_SEVEN
+ls
+clear
+cd Mod07
+ls
+clea
+mkdir Challenge
+ls
+clear
+lsd
+clear
+cd challenge
+ls
+clear
+ls
+clear
+nvim
+ls
+clear
+ls
+clear
+ls
+clear
+nvim
+clear
+ls
+clear
+cd code
+ls
+clear
+cd JAVAS_SEVEN
+ls
+cela
+cd JAVA_SEVEN
+ls
+celar
+cd Mod07
+ls
+clea
+cd 07-10-SelectionSort
+ls
+clear
+ls
+javac TestListing3.java
+ls
+clear
+ls
+java TestListing3
+clear
+ls
+cd ..
+ls
+cd 07-11-MagpieLab
+ls
+clear
+lsd
+clear
+ls
+clear
+nvim
+clear
+ls
+javac MagpieRunner.java
+javac MapgieRunner4.java
+javac MagpieRunner4.java
+java MagpieRunner4
+clear
+ls
+javac MagpieRunner4.java
+javac MagpieRunner4.java
+javac MagpieRunner4.java
+java MagpieRunner4
+clear
+ls
+clear
+cd code
+ls
+cd JAVA_SEVEN
+ls
+cd Mod07
+ls
+cd 07-11-MagpieLab
+ls
+ls
+clear
+ls
+cd ..
+cd 
+cd code/JAVA_SEVEN/Mod08
+ls
+cd Test
+ls
+clear
+cd 2dArray.java
+ls
+javac 2dArray.java
+javac TwoDArray.java
+javac TwoDArray.java
+ls
+java TwoDArray
+ls
+clear
+lsd
+clear
+ls
+clear
+ls
+javac TwoDArray.java
+javac TwoDArray.java
+ls
+javac TwoDArray.java
+javac TwoDArray.java
+java TwoDArray
+java TwoDArray
+javac TwoDArray.java
+javac TwoDArray.java
+java TwoDArray
+javac TwoDArray.java
+java TwoDArray
+ls
+cd ..
+clear
+ls
+cd 8_01_SequentialSearch
+ls
+javac MusicTesterV1.java
+s
+clear
+ls
+lsd
+clear
+javac MusicTesterV1.java
+java MusicTesterV1
+javac MusicTesterV1.java
+java MusicTesterV1
+javac MusicTesterV1.java
+java MusicTesterV1
+javac MusicTesterV1.java
+javac MusicTesterV1.java
+java MusicTesterV1
+ls
+clear
+ls
+clear
+javac MusicTesterV1.java
+clear
+java MusicTesterV1
+clear
+cd
+clear
+ls
+clear
+ls
+clear
+clear
+ls
+clea
+clear
+cd code
+ls
+cd JAVA_SEVEN
+ls
+cla
+clea
+cd Mod07
+ls
+clea
+mkdir 07-10-SelectionSort
+ls
+clea
+cd 07-10-SelectionSort
+ls
+clea
+ls
+clear
+ls
+clear
+ls
+ls
+clear
+nvim
+ls
+clear
+cd..
+cd ..
+ls
+clear
+ls
+cd 07-11-MagpieLab
+ls
+clear
+c
+ncim
+nvim
+ls
+clear
+cd 
+cd code/JAVA_SEVEN
+ls
+clear
+cd Mod0
+nvim
+lear
+clear
+ls
+clear
+ls
+clear]
+clear
+cd code/JAVA_SEVEN
+ls
+clear
+cd Mod08/8_02_BinarySearch
+ls
+clear
+cd
+clear
+sips -s format jpeg ~/Downloads/IMG_2758.heic --out ~/Download/passport.jpg\
+
+sips -s format jpeg ~/Downloads/IMG_2758.heic --out ~/Download/passport.jpg\
+
+sips -s format jpeg ~/Downloads/IMG_2758.heic --out ~/Downloads/passport.jpg\
+
+clear
+lsc
+ls
+clear
+ls
+clear
+ls
+clear
+cd code/JAVA_SEVEN
+ls
+clear
+cd Mod08
+ls
+clear
+ls
+mkdir 8_02_BinarySearch
+cd 8_02_BinarySearch
+ls
+clear
+nvim
+ls
+cd ..
+l
+cd ..
+nvim
+ls
+clear
+ls
+clear
+ls
+clear
+cd code
+ls
+cd JAVA_SEVE
+cd JAVA_SEVEN
+ls
+clear
+mkdir Mod09
+ls
+clar
+cd Mod09
+ls
+ls
+clear
+ls
+ls
+clear
+mkdir 09.02_Class_Hierachies/
+ls
+cd 09.02_Class_Hierachies
+ls
+ls
+clear
+nvim
+/Volumes/Installer/Devious\ Machines\ Pro\ Effects\ Bundle\ MAC ; exit;
+clear
+unrar x "/Users/joseph/Downloads/Ugritone Almighty Midi Pack.rar"
+unrar x "/Users/joseph/Downloads/Ugritone Almighty Midi Pack.rar" ~/Downloads/midipack/
+clear
+ls
+clear
+clear
+brew install --cask wine
+brew install --cask wine-stable
+clear
+1;9u==
+clear
+ls
+clear
+ls
+clear
+nvim
+ls
+clear
+cd code/JAVA_SEVEN/mod09
+ls
+cd 09.03_Polymorphism
+ls
+clear
+ls
+clear
+nvim
+cd ..
+ls
+celar
+clear
+nvim
+cd ..
+mkdir mod10
+ls
+cd mod10
+ls
+clear
+touch modrian.txt
+nvim
+ls
+mkdir 10.05_fibonacci
+ls
+cd 10.05_fibonacci
+ls
+clear
+ls
+ls
+nvim
+ls
+clear
+lsd
+clear
+ccd ..
+cd ..
+ls
+clear
+ls
+clea
+lsd
+mkdir 10.07_merge_challenge
+ls
+nvim
+ls
+clear
+lsd
+clear
+ls
+clea
+clear
+lsd
+clear
+ls
+clear
+nvim
+ls
+clear
+lsd
+clear
+s
+clear
+cd code
+ls
+clear
+cd JAVA_SEVEN
+ls
+cd mod10
+ls
+mkdir 10.08_Elevens
+ls
+clear
+nvim
+ls
+clear
+lsd
+clear
+ddr
+clear
+test "$?BASH_VERSION" = "0" || eval 'setenv() { export "$1=$2"; }';                setenv PATH "/Applications/Wine Stable.app/Contents/Resources/start/bin:/Applications/Wine Stable.app/Contents/Resources/wine/bin:$PATH"; winehelp --clear
+test "$?BASH_VERSION" = "0" || eval 'setenv() { export "$1=$2"; }';                setenv PATH "/Applications/Wine Stable.app/Contents/Resources/start/bin:/Applications/Wine Stable.app/Contents/Resources/wine/bin:$PATH"; winehelp --clear
+wine /Users/joseph/Downloads/XLN.Audio.RC-20.Retro.Color.v1.0.5.WIN.OSX-R2R/R2R/XLN_KeyGen.exe
+clear
+ls
+clear
+nvim
+ls
+cd code
+l
+clear
+ls
+clear
+cd java
+ls
+mkdir random
+ls
+clear
+cd random
+ls
+nvim
+clear
+cd 
+ls
+clear
+sudo sh '/Volumes/Arturia - FX Collection 4 v18.10.2023/2-Patch/Delay Brigade.command'
+sudo sh '/Volumes/Arturia - FX Collection 4 v18.10.2023/2-Patch/Delay Brigade.comma7;9
+clear
+sudo sh '/Volumes/Arturia - FX Collection 4 v18.10.2023/2-Patch/Delay Tape-201.command'
+sudo chmod -R 777 
+sudo chmod -R 777 '/Volumes/Arturia - FX Collection 4 v18.10.2023/2-Patch/Delay Brigade.command'
+ls
+lear
+ls
+clear
+nvim 
+ls
+clear
+nvim '/Volumes/Arturia - FX Collection 4 v18.10.2023/2-Patch/Delay Brigade.command'
+nvim '/Volumes/Arturia - FX Collection 4 v18.10.2023/2-Patch/Delay Brigade.command'
+/Volumes/Dear\ Reality\ Plugin\ Bundle\ 2024.08.18\ macOS-HCiSO/Open\ Gatekeeper\ Friendly ; exit;

@@ -1,0 +1,19 @@
+
+# cmd + shift + , -> Default reload keybind
+
+#font styling
+font-family = IosevkaTerm NFM
+font-style = Regular
+font-size = 20
+
+#window styling
+title = " "
+macos-titlebar-proxy-icon = hidden
+window-decoration = none
+background = 151515 
+window-padding-x = 5
+window-padding-y = 5
+
+# Keybinds 
+# Cant unbind on MAcos. keybind = +w=nop # on MacOs, it's Cmd
+

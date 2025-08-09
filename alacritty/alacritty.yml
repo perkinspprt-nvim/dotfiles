@@ -1,0 +1,74 @@
+#   ___  _                 _ _   _         
+#  / _ \| |               (_) | | |        
+# / /_\ \ | __ _  ___ _ __ _| |_| |_ _   _ 
+# |  _  | |/ _` |/ __| '__| | __| __| | | |
+# | | | | | (_| | (__| |  | | |_| |_| |_| |
+# \_| |_/_|\__,_|\___|_|  |_|\__|\__|\__, |
+#                                    __/ |
+#                                   |___/ 
+#
+
+font:
+  normal:
+    family: "IosevkaTerm Nerd Font"
+    style: Regular
+  size: 20.0  # or 15 if you like bigger text
+  offset:
+    x: 1      # horizontal spacing between characters
+    y: 1      # vertical padding
+  glyph_offset:
+    x: 0
+    y: 1
+  builtin_box_drawing: false
+
+# Optional: Better anti-aliasing
+draw_bold_text_with_bright_colors: true
+
+colors:
+  primary:
+    background: '#151515' 
+    foreground: '#C1C1C1'
+  normal:
+    black:   '#1C1C1C'
+    red:     '#5f8787'
+    green:   '#9b8d7f'
+    yellow:  '#8c7f70'
+    blue:    '#888888'
+    magenta: '#999999'
+    cyan:    '#aaaaaa'
+    white:   '#c1c1c1'
+
+
+cursor:
+  style:
+    shape: Beam
+    blinking: Always
+  blink_interval: 700
+  unfocused_hollow: true
+  thickness: 0.10
+
+window:
+  decorations: None
+  opacity: 1.00
+  padding:
+    x: 8
+    y: 5
+
+shell:
+  program: /bin/zsh
+
+env: 
+  TERM: xterm-256color
+
+
+# Keybindings.
+key_bindings:
+  - key: Q
+    mods: Command
+    action: none
+
+  - key: W
+    mods: Command
+    action: none 
+
+

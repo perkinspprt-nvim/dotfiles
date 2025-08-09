@@ -1,0 +1,35 @@
+{
+	"usage": true,
+	"motd": {
+		"cloudBuildErrorAfter": 1594252800000,
+		"cloudBuildWarnAfter": 1590019200000,
+		"defaultNode10After": 1594252800000,
+		"minVersion": "3.0.5",
+		"node8DeploysDisabledAfter": 1613390400000,
+		"node8RuntimeDisabledAfter": 1615809600000,
+		"node8WarnAfter": 1600128000000,
+		"fetched": 1717748885406
+	},
+	"analytics-uuid": "d49906b3-ce89-41f8-aa64-ff6bbe18de1c",
+	"user": {
+		"iss": "accounts.google.com",
+		"azp": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"aud": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"sub": "103852099281756015587",
+		"email": "joseph.kizito.dev@gmail.com",
+		"email_verified": true,
+		"at_hash": "qW8pZO9Yr8AKOnqnREhpXg",
+		"iat": 1717749049,
+		"exp": 1717752649
+	},
+	"tokens": {
+		"expires_at": 1717752648103,
+		"access_token": "ya29.a0AXooCgu0MQrObkPV-5dU7F9mH07Rj_jO4BxLr-GZ8WWAzv_8pr5Epo-mKAxi8iUtWBPWvl8uwr_DCYV07Ry7lJrw44TamZFCwZoa9UCieBdq_3JfGqGpN8p12Dd-8K4XIvkx6OKzakRKiRsdY0UNO24nv3_uI1g_4-2on-WMAAaCgYKAQASARISFQHGX2Mix9odkzRVXGNeEOKF5mlCZQ0177",
+		"expires_in": 3599,
+		"refresh_token": "1//03rjownTO4qcrCgYIARAAGAMSNwF-L9Irz6qpLCa9830qPQFUMSoBQacY-_Wnox8UEQuj47iSrWouh50EehBYc0AoxBpxqznLJuA",
+		"scope": "https://www.googleapis.com/auth/firebase https://www.googleapis.com/auth/cloud-platform openid https://www.googleapis.com/auth/cloudplatformprojects.readonly https://www.googleapis.com/auth/userinfo.email",
+		"token_type": "Bearer",
+		"id_token": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjY3NGRiYmE4ZmFlZTY5YWNhZTFiYzFiZTE5MDQ1MzY3OGY0NzI4MDMiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJhY2NvdW50cy5nb29nbGUuY29tIiwiYXpwIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwiYXVkIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwic3ViIjoiMTAzODUyMDk5MjgxNzU2MDE1NTg3IiwiZW1haWwiOiJqb3NlcGgua2l6aXRvLmRldkBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiYXRfaGFzaCI6InFXOHBaTzlZcjhBS09ucW5SRWhwWGciLCJpYXQiOjE3MTc3NDkwNDksImV4cCI6MTcxNzc1MjY0OX0.pupBO9MSPNP3RvxU5s_2bGm_uOxy7pmORUOc2MZXPwH8EolKTNSp8FrXH-AIrStpMbsf6O85rwH4jfMDvWS1iSSEyi2elXKJQXVou7O9WsHR-VP4o39ooq6dRRMsakFLCDKMEhCde7ne7qoOYq_yDkxe04Bgx5QmXr_UxOWJNx3HEtcoZhNhM60LHS9yVPwBituWT5jd-pRdVngW3By9HNf3M8ogxMfkjsRv8FkezsBWq2gDndGK2UTob4EfSyTiC59ORK7eoL8gzY9o5YTz9bXXI6oxzwpnN21gZTiryvuzG28dZhuwxQk6UBVpi_sF34YnD3ZHE78klrDjonOvKg"
+	},
+	"lastError": 1717757902220
+}
